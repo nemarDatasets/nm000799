@@ -1,4 +1,4 @@
-# hygrip.h5 (fNIRS)
+# fNIRS, EEG, EMG and force during hand grip in adults (Ortega et al. 2020)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
@@ -56,3 +56,10 @@ Complete data-set, that comprises the task signal (a dynamically varying force s
 - group letters A..N are the participant labels of the release.
 - event code -1 marks the session begin/end time-stamps; a separate 'relax' code is not used in the oi1 events (codes -1/0/1 only).
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/figshare_12383639/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check OK; channel layout CONSISTENT, 1 outlier recordings.
+- sourcedata/paper/10.3389_fnins.2020.00919.pdf: open-access PDF of the paper (CC-BY).

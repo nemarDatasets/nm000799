@@ -1,0 +1,47 @@
+{
+ "cid": "figshare:12383639",
+ "code": "census-2026-11-04c",
+ "target_dir": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/figshare/12383639",
+ "time": "2026-11-04T13:53:00Z",
+ "recordings": [
+  {
+   "format": "generic:h5",
+   "path": "hygrip.h5",
+   "size": 4636166744,
+   "n_samples": 19735,
+   "fs": null,
+   "fs_src": "",
+   "n_series": 24,
+   "duration_s": null,
+   "why": "array G/oxy [24, 19735] fs=None ()"
+  }
+ ],
+ "sidecars": [],
+ "participants": [],
+ "channels_tsv": [],
+ "events_types": {},
+ "errors": [],
+ "exts": {
+  "py": 4,
+  "png": 2,
+  "ipynb": 2,
+  "gitignore": 1,
+  "": 1,
+  "md": 1,
+  "yml": 1,
+  "h5": 1
+ },
+ "n_files": 3,
+ "bytes": 4638329301,
+ "n_entries": 13,
+ "bids_dirs": [],
+ "kind_counts": {
+  "readme": 1,
+  "generic": 1
+ },
+ "generic_derivative_skipped": 0,
+ "generic_candidates": 1,
+ "state": "measured",
+ "seconds": 2.9,
+ "_enrich_note": "fields names_sample/readme and per-recording meta (acquisition metadata) left out; not read by the converter"
+}

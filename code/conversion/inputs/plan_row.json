@@ -1,0 +1,18 @@
+{
+ "id": "figshare_12383639",
+ "cid": "figshare:12383639",
+ "decision": "convert",
+ "reason": "",
+ "family": "table",
+ "fam_order": "4",
+ "hours": "unknown",
+ "participants": "14",
+ "format": "generic:h5",
+ "device": "unknown",
+ "licence": "MIT",
+ "size_gb": "4.64",
+ "n_files": "3",
+ "bids_compliant": "no",
+ "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/figshare/12383639",
+ "title": "hygrip.h5"
+}

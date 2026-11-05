@@ -1,5 +1,5 @@
 {
-  "Name": "hygrip.h5 (fNIRS)",
+  "Name": "fNIRS, EEG, EMG and force during hand grip in adults (Ortega et al. 2020)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "MIT",

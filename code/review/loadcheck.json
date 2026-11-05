@@ -1,0 +1,397 @@
+{
+ "id": "figshare_12383639",
+ "n_files": 14,
+ "checked": 14,
+ "files": [
+  {
+   "file": "sub-p001/nirs/sub-p001_task-handgrip_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 12.5,
+   "n_times": 16760,
+   "sidecar_sfreq": 12.5,
+   "sfreq_match": true,
+   "events_tsv": 23,
+   "annotations": 23,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.11994465
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p002/nirs/sub-p002_task-handgrip_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 12.499999999999998,
+   "n_times": 14600,
+   "sidecar_sfreq": 12.5,
+   "sfreq_match": true,
+   "events_tsv": 23,
+   "annotations": 23,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.41207395
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p003/nirs/sub-p003_task-handgrip_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 12.5,
+   "n_times": 15670,
+   "sidecar_sfreq": 12.5,
+   "sfreq_match": true,
+   "events_tsv": 23,
+   "annotations": 23,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.29977585
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p004/nirs/sub-p004_task-handgrip_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 12.5,
+   "n_times": 14505,
+   "sidecar_sfreq": 12.5,
+   "sfreq_match": true,
+   "events_tsv": 23,
+   "annotations": 23,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.24800270000000002
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p005/nirs/sub-p005_task-handgrip_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 12.5,
+   "n_times": 14180,
+   "sidecar_sfreq": 12.5,
+   "sfreq_match": true,
+   "events_tsv": 23,
+   "annotations": 23,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.38090735
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p006/nirs/sub-p006_task-handgrip_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 12.5,
+   "n_times": 14105,
+   "sidecar_sfreq": 12.5,
+   "sfreq_match": true,
+   "events_tsv": 23,
+   "annotations": 23,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1737891
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p007/nirs/sub-p007_task-handgrip_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 12.5,
+   "n_times": 19735,
+   "sidecar_sfreq": 12.5,
+   "sfreq_match": true,
+   "events_tsv": 29,
+   "annotations": 29,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.25085335
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p008/nirs/sub-p008_task-handgrip_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 12.500000000000002,
+   "n_times": 19040,
+   "sidecar_sfreq": 12.5,
+   "sfreq_match": true,
+   "events_tsv": 29,
+   "annotations": 29,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2300655
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p009/nirs/sub-p009_task-handgrip_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 12.5,
+   "n_times": 17490,
+   "sidecar_sfreq": 12.5,
+   "sfreq_match": true,
+   "events_tsv": 29,
+   "annotations": 29,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1886294
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p010/nirs/sub-p010_task-handgrip_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 12.5,
+   "n_times": 18805,
+   "sidecar_sfreq": 12.5,
+   "sfreq_match": true,
+   "events_tsv": 29,
+   "annotations": 29,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2351649
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p011/nirs/sub-p011_task-handgrip_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 12.5,
+   "n_times": 18250,
+   "sidecar_sfreq": 12.5,
+   "sfreq_match": true,
+   "events_tsv": 29,
+   "annotations": 29,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.25690749999999996
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p012/nirs/sub-p012_task-handgrip_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 12.499999999999998,
+   "n_times": 18335,
+   "sidecar_sfreq": 12.5,
+   "sfreq_match": true,
+   "events_tsv": 29,
+   "annotations": 29,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.24230595
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p013/nirs/sub-p013_task-handgrip_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 12.5,
+   "n_times": 18410,
+   "sidecar_sfreq": 12.5,
+   "sfreq_match": true,
+   "events_tsv": 29,
+   "annotations": 29,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.37268904999999997
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p014/nirs/sub-p014_task-handgrip_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 12.5,
+   "n_times": 18505,
+   "sidecar_sfreq": 12.5,
+   "sfreq_match": true,
+   "events_tsv": 29,
+   "annotations": 29,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.39642615000000003
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  }
+ ],
+ "n_bad": 0,
+ "types_total": {
+  "fnirs_cw_amplitude": 672
+ },
+ "sfreqs": [
+  12.499999999999998,
+  12.5,
+  12.500000000000002
+ ],
+ "annotations_total": 370,
+ "verdict": "LOAD_OK",
+ "seconds": 13.5
+}

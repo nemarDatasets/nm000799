@@ -1,0 +1,68 @@
+{
+ "reader": "arrays",
+ "include_regex": "(^|/)hygrip\\.h5$",
+ "expand": {
+  "axes": {
+   "g": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N"
+   ]
+  },
+  "entities": {
+   "sub": "{g}"
+  }
+ },
+ "task": "handgrip",
+ "arrays": {
+  "container": "h5",
+  "signals": [
+   {
+    "var": "{g}.oi1",
+    "kind": "raw:760",
+    "transpose": true
+   },
+   {
+    "var": "{g}.oi2",
+    "kind": "raw:850",
+    "transpose": true
+   }
+  ],
+  "fs_var": "@oi1_sfreq",
+  "labels_var": "@scalp_chan_name",
+  "events": [
+   {
+    "var": "{g}.oi1.@events",
+    "mode": "onset_code"
+   }
+  ]
+ },
+ "sidecar_meta": {
+  "ManufacturerName": "NIRx",
+  "Model": "NIRScout"
+ },
+ "table_note": "single HDF5 file hygrip.h5 with one group per participant (A..N, 14 groups); per group oi1 / oi2 (24 x n raw light intensity) and oxy / dxy (24 x n, mol); root attributes oi1_sfreq = oi2_sfreq = 12.5, oi1_units / oi2_units '1', nirs_wl 'wl1[nm]=760,wl2[nm]=850', nirs_SD 'd[cm]=3', scalp_chan_name (24 channel names) (lane 7 tables inspect/figshare_12383639.txt). Paper (Front Neurosci 2020, PMC7649364): \"fNIRS was recorded using a NIRScout system (NIRx\". The raw oi1/oi2 are converted; oxy/dxy are derived.",
+ "known_gaps": [
+  "24 channels named by scalp position (scalp_chan_name, kept in the notes) without source/detector pairs: source/detector indices are the channel numbers; polar channel positions (scalp_chan_locs) not converted",
+  "oxy/dxy (HbO/HbR in mol, derived with DPF 5.98/7.54) and EEG/EMG/EOG/force/breathing not converted",
+  "group letters A..N are the participant labels of the release",
+  "event code -1 marks the session begin/end time-stamps; a separate 'relax' code is not used in the oi1 events (codes -1/0/1 only)"
+ ],
+ "trial_type_map": {
+  "-1": "session_begin_end",
+  "0": "left_hand",
+  "1": "right_hand"
+ },
+ "events_evidence": "release README (hygrip_code.zip hygrip-master/README.md): each measure has \"an attribute called `events` containing the times at which an instruction is given during the recording (e.g. 'relax', 'left-hand', 'right-hand') and the 'begin and 'end' time-stamps\"; utils/pipelines.py compares evts[i,0] with times = np.arange(n) / fs (seconds), skips evts[i,1] == -1, and splits left_inds = evts[:, 1] == 0, right_inds = evts[:, 1] == 1"
+}
