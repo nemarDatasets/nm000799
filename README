@@ -1,0 +1,58 @@
+# hygrip.h5 (fNIRS)
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+Complete data-set, that comprises the task signal (a dynamically varying force signal that is displayed visually), co-located brain signals in form of electroencephalography (EEG) and near-infrared spectroscopy (NIRS) that captures a higher spatial resolution oxygenation cortical response, the [...]
+
+## Source
+
+- Repository: figshare (figshare:12383639)
+- Dataset DOI: https://doi.org/10.6084/m9.figshare.12383639.v3
+- URL: https://figshare.com/articles/dataset/hygrip_h5/12383639
+- Creators (repository metadata): Ortega, Pablo; Zhao, Tong; Faisal, Aldo A
+- Publication year: 2021
+- Licence stated by the source: MIT (https://opensource.org/licenses/MIT)
+- Associated paper: doi:10.3389/fnins.2020.00919 (HYGRIP: Full-Stack Characterization of Neurobehavioral Signals (fNIRS, EEG, EMG, Force, and Breathing) During a Bimanual Grip Force Control Task) [paper link (confirmed, reverse;title)]
+
+## Contents of this copy
+
+- Recordings converted: 14 of 14 selected (table files in the release); subjects: 14; total duration: 5.298 h.
+- fNIRS recording files found by the census, by format: {'table': 1}. Only the table files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'py': 4, 'png': 2, 'ipynb': 2, 'gitignore': 1, '': 1, 'yml': 1, 'h5': 1}. They stay available from the source repository.
+- Tasks (BIDS task labels): handgrip.
+- Signal type (census): Hb concentration (table names/headers).
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 672}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+
+## Participants
+
+- participants.tsv lists the 14 converted subjects. No per-subject demographic table was found in the release, so only participant_id is given.
+- Paper text on participants (scope as stated in the paper, which may cover a subgroup or a larger sample than this release): "Fourteen (N = 14, anonymized IDs from A to N) healthy, right-handed volunteers participated in the production of this data set."
+
+## Conversion
+
+- signal tables were written to SNIRF 1.1. Raw light-intensity columns became CW amplitude channels (SNIRF dataType 1, one channel per source-detector pair and wavelength); values are unchanged. The tables carry no probe pair list, so source/detector indices are the channel numbers of the export (S<k>_D<k>), not optode identities; no positions are stored (optodes n/a). Event codes from the marker (or Task) column became stim groups.
+- single HDF5 file hygrip.h5 with one group per participant (A..N, 14 groups); per group oi1 / oi2 (24 x n raw light intensity) and oxy / dxy (24 x n, mol); root attributes oi1_sfreq = oi2_sfreq = 12.5, oi1_units / oi2_units '1', nirs_wl 'wl1[nm]=760,wl2[nm]=850', nirs_SD 'd[cm]=3', scalp_chan_name (24 channel names) (lane 7 tables inspect/figshare_12383639.txt). Paper (Front Neurosci 2020, PMC7649364): "fNIRS was recorded using a NIRScout system (NIRx". The raw oi1/oi2 are converted; oxy/dxy are derived.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 14 of 14 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Notes from the readers: channel labels in the source (@scalp_chan_name, channel order): C3 sup-antcor, C3 sup-poscor, C3 suphor-ant, C3 suphor-cor, C3 suphor-pos, C3 hor-antcor, C3 hor-poscor, C3 infhor-ant, C3 infhor-cor, C3 infhor-pos, C3 inf-antcor, C3 inf-poscor, C4 sup-antcor, C4 sup-poscor, C4 suphor-ant, C4 suphor-cor, C4 suphor-pos, C4 hor-antcor, C4 hor-poscor, C4 infhor-ant, C4 infhor-cor, C4 infhor-pos, C4 inf-antcor, C4 inf-poscor; fs 12.5 Hz from @oi1_sfreq; signal arrays without a probe layout: source/detector indices are the channel numbers; stimulus names mapped to one spelling per trigger code (dataset config trial_type_map).
+
+## Optode positions
+
+- The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
+- Census position class: (e) none.
+
+## Events
+
+- 370 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+
+## Known gaps
+
+- 24 channels named by scalp position (scalp_chan_name, kept in the notes) without source/detector pairs: source/detector indices are the channel numbers; polar channel positions (scalp_chan_locs) not converted.
+- oxy/dxy (HbO/HbR in mol, derived with DPF 5.98/7.54) and EEG/EMG/EOG/force/breathing not converted.
+- group letters A..N are the participant labels of the release.
+- event code -1 marks the session begin/end time-stamps; a separate 'relax' code is not used in the oi1 events (codes -1/0/1 only).
+

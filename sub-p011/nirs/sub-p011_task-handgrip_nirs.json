@@ -1,0 +1,11 @@
+{
+  "TaskName": "handgrip",
+  "SamplingFrequency": 12.5,
+  "NIRSChannelCount": 48,
+  "NIRSSourceOptodeCount": 24,
+  "NIRSDetectorOptodeCount": 24,
+  "RecordingDuration": 1460.0,
+  "RecordingType": "continuous",
+  "Manufacturer": "NIRx",
+  "ManufacturersModelName": "NIRScout"
+}

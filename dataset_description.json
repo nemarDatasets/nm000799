@@ -1,0 +1,31 @@
+{
+  "Name": "hygrip.h5 (fNIRS)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "MIT",
+  "Authors": [
+    "Ortega, Pablo",
+    "Zhao, Tong",
+    "Faisal, Aldo A"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.6084/m9.figshare.12383639.v3",
+    "https://figshare.com/articles/dataset/hygrip_h5/12383639",
+    "https://doi.org/10.3389/fnins.2020.00919"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "6c6895473c",
+      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.6084/m9.figshare.12383639.v3",
+      "URL": "https://figshare.com/articles/dataset/hygrip_h5/12383639"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3389/fnins.2020.00919)."
+}
