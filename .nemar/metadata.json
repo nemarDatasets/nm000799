@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS, EEG, EMG and force during hand grip in adults (Ortega et al. 2020)",
-  "description": "This dataset contains fNIRS recordings from 14 healthy, right-handed adults performing a unimanual dynamic grip force task (HYGRIP). The original release also covers EEG, EMG, force and breathing signals. This BIDS-NIRS copy converts only the raw continuous-wave fNIRS light-intensity data (24 channels, 760/850 nm, 12.5 Hz, NIRScout) to SNIRF, together with task event markers. The aim is to characterize neurobehavioral signals during bimanual and unimanual grip force control.",
-  "methods_description": "fNIRS was recorded with a NIRScout (NIRx) system at 760 and 850 nm and a 12.5 Hz sampling rate, using 12 channels over each hemisphere (C3 and C4 regions) at 3 cm source-detector distance. Participants performed a visually guided dynamic grip force task. Raw light-intensity tables were converted to SNIRF 1.1 without filtering or resampling.",
+  "description": "Multimodal recordings from 14 healthy right-handed adults performing a bimanual grip force control task (HYGRIP). The dataset combines fNIRS (raw CW amplitude at 760 and 850 nm), 24-channel EEG, surface EMG, EOG and the visually displayed force task signal. This is a BIDS-NIRS (SNIRF) conversion with added EEG and physiology recordings, derived from the public figshare release.",
+  "methods_description": "fNIRS was recorded with a NIRScout system (12.5 Hz, 3 cm source-detector distance, 24 channels over the sensorimotor cortex). EEG, EMG and EOG were recorded with a Brain Products actiCHamp amplifier at 4 kHz, then low-pass filtered and downsampled to 1 kHz. Participants performed a handgrip force-tracking task with a dynamically varying force target.",
   "license": "MIT",
   "dataset_type": "raw",
   "authors": {
@@ -26,20 +26,20 @@
       "term": "EMG"
     },
     {
-      "term": "grip force"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
       "term": "Hand Strength",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D018737"
     },
     {
+      "term": "grip force"
+    },
+    {
       "term": "motor control"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -65,14 +65,17 @@
     }
   ],
   "resource_type_general": "Dataset",
-  "resource_type_specific": "fNIRS Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
+    "eeg",
     "nirs"
   ],
   "sizes": [
-    "4.41 GB (19 files)"
+    "6.47 GB (33 files)"
   ],
   "formats": [
+    ".eeg",
+    ".gz",
     ".h5",
     ".json",
     ".md",
@@ -83,7 +86,9 @@
     ".snirf",
     ".tsv",
     ".txt",
+    ".vhdr",
+    ".vmrk",
     ".zip"
   ],
-  "source_hash": "b71929b49fc9980e401c57a2e2efc7a3aa70d5139d22c28580ad62359ea43279"
+  "source_hash": "6f87c5f566069b282f220139f39ad00a2a5dc5ca1fbbc60acd06c30cbb889578"
 }
