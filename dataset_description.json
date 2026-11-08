@@ -27,5 +27,8 @@
       "URL": "https://figshare.com/articles/dataset/hygrip_h5/12383639"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3389/fnins.2020.00919)."
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3389/fnins.2020.00919).",
+  "EthicsApprovals": [
+    "The studies involving human participants were reviewed and approved by Imperial College London Research Ethics Committee."
+  ]
 }

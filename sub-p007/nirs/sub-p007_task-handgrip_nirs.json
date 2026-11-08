@@ -7,5 +7,7 @@
   "RecordingDuration": 1578.8,
   "RecordingType": "continuous",
   "Manufacturer": "NIRx",
-  "ManufacturersModelName": "NIRScout"
+  "ManufacturersModelName": "NIRScout",
+  "NIRSPlacementScheme": "montage relative to the 10-20 system, with reference to C3, C4, over bilateral motor cortex (see README)",
+  "CapManufacturersModelName": "custom"
 }

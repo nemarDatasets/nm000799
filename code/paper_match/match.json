@@ -1,0 +1,298 @@
+{
+ "nm": "nm000799",
+ "written_utc": "2026-11-08T16:54:27Z",
+ "matched_against": {
+  "repo": "nemarDatasets/nm000799",
+  "branch": "main",
+  "sha": "e629b1754d19972f15204052bfc76c398005e6d0",
+  "commit_date": "2026-11-05T18:18:28+00:00",
+  "commit_subject": "Update NEMAR metadata (pipeline: validated) [skip ci]",
+  "cloned_utc": "2026-11-08T15:27:19Z",
+  "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
+ },
+ "document": {
+  "k": 0,
+  "doi": "10.3389/fnins.2020.00919",
+  "title": "HYGRIP: Full-Stack Characterization of Neurobehavioral Signals (fNIRS, EEG, EMG, Force, and Breathing) During a Bimanual Grip Force Control Task",
+  "source_kind": "deposit sourcedata/paper copy (PDF)",
+  "source_url": "https://www.frontiersin.org/articles/10.3389/fnins.2020.00919/pdf",
+  "indexed_text": "text/nm000799__0.txt",
+  "kind": "paper",
+  "first_author": "Pablo Ortega",
+  "year": 2020,
+  "licence_of_this_copy": "CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.",
+  "plain_text": "text/nm000799.txt",
+  "meta": "text/nm000799.meta.json"
+ },
+ "association": {
+  "verdict": "confirmed",
+  "evidence": [
+   {
+    "what": "data statement",
+    "paper": "raw data (14 subjects) at a doi footnote (figshare hygrip)",
+    "deposit": "ReferencesAndLinks https://doi.org/10.6084/m9.figshare.12383639.v3 (hygrip.h5) and doi 10.3389/fnins.2020.00919",
+    "quote": "Raw data (2.8 h of data- worth time, 328 trials and 14 subjects) available at",
+    "location": "page 2",
+    "source": "https://www.frontiersin.org/articles/10.3389/fnins.2020.00919/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fnins.2020.00919; page 2, paragraph 5 of text/nm000799__0.txt]"
+   },
+   {
+    "what": "N",
+    "paper": "14 healthy right-handed volunteers",
+    "deposit": "14 sub-* folders, 14 recordings",
+    "quote": "healthy, right-handed volunteers participated in the production of thi s data set",
+    "location": "page 2",
+    "source": "https://www.frontiersin.org/articles/10.3389/fnins.2020.00919/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fnins.2020.00919; page 2, paragraph 6 of text/nm000799__0.txt]"
+   },
+   {
+    "what": "task",
+    "paper": "unimanual dynamic grip force task (HYGRIP)",
+    "deposit": "TaskName handgrip",
+    "quote": "In total, 14 right-handed subjects performed a uni-manual dynamic grip force task",
+    "location": "page 1",
+    "source": "https://www.frontiersin.org/articles/10.3389/fnins.2020.00919/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fnins.2020.00919; page 1, paragraph 0 of text/nm000799__0.txt]"
+   },
+   {
+    "what": "device",
+    "paper": "NIRScout (NIRx), 760/850 nm, 12.5 Hz, 12 channels per hemisphere",
+    "deposit": "NIRScout (NIRx), 12.5 Hz, 760/850; 24 pairs (table export, channel = column)",
+    "quote": "We used a total of 12 optodes per hemisphere (10 sources and eight detectors in total) sampling at 12.5 Hz.",
+    "location": "page 4",
+    "source": "https://www.frontiersin.org/articles/10.3389/fnins.2020.00919/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fnins.2020.00919; page 4, paragraph 23 of text/nm000799__0.txt]"
+   },
+   {
+    "what": "authors",
+    "paper": "Ortega P, Zhao T, Faisal AA (Frontiers in Neuroscience)",
+    "deposit": "Authors: Ortega, Pablo; Zhao, Tong; Faisal, Aldo A"
+   },
+   {
+    "what": "dates",
+    "paper": "Frontiers in Neuroscience 2020",
+    "deposit": "figshare 12383639 v3 (2021)"
+   }
+  ],
+  "note": "the release has no probe layout (source/detector = channel index), so its 24 sources/24 detectors are not the paper's 10 sources / 8 detectors"
+ },
+ "fields": [
+  {
+   "fact": "device.make",
+   "deposit": {
+    "value": "NIRx",
+    "file": "sub-p001/nirs/sub-p001_task-handgrip_nirs.json (Manufacturer; 1 distinct value(s) over 14 sidecars)"
+   },
+   "paper": {
+    "value": "NIRx",
+    "quote": "fNIRS signals were recorded using a NIRScout system (NIRx Medizintechnik GmbH, Berlin, Germany).",
+    "location": "page 4",
+    "source": "https://www.frontiersin.org/articles/10.3389/fnins.2020.00919/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fnins.2020.00919; page 4, paragraph 23 of text/nm000799__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "device.model",
+   "deposit": {
+    "value": "NIRScout",
+    "file": "sub-p001/nirs/sub-p001_task-handgrip_nirs.json (ManufacturersModelName; 1 distinct value(s) over 14 sidecars)"
+   },
+   "paper": {
+    "value": "NIRScout",
+    "quote": "fNIRS signals were recorded using a NIRScout system (NIRx Medizintechnik GmbH, Berlin, Germany).",
+    "location": "page 4",
+    "source": "https://www.frontiersin.org/articles/10.3389/fnins.2020.00919/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fnins.2020.00919; page 4, paragraph 23 of text/nm000799__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "device.wavelengths_nm",
+   "deposit": {
+    "value": [
+     760,
+     850
+    ],
+    "file": "sub-p001/nirs/sub-p001_task-handgrip_channels.tsv (wavelength_nominal column)"
+   },
+   "paper": {
+    "value": [
+     760,
+     850
+    ],
+    "quote": "Two wavelengths ( wl1 = 760 nm, wl2 = 850 nm) continuous functional near-infrared spectroscopy (fNIRS) was used",
+    "location": "page 4",
+    "source": "https://www.frontiersin.org/articles/10.3389/fnins.2020.00919/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fnins.2020.00919; page 4, paragraph 23 of text/nm000799__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "device.sampling_rate_hz",
+   "deposit": {
+    "value": 12.5,
+    "file": "sub-p001/nirs/sub-p001_task-handgrip_nirs.json (SamplingFrequency; 1 distinct value(s) over 14 sidecars)"
+   },
+   "paper": {
+    "value": 12.5,
+    "quote": "We used a total of 12 optodes per hemisphere (10 sources and eight detectors in total) sampling at 12.5 Hz.",
+    "location": "page 4",
+    "source": "https://www.frontiersin.org/articles/10.3389/fnins.2020.00919/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fnins.2020.00919; page 4, paragraph 23 of text/nm000799__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.n_sources",
+   "deposit": {
+    "value": 24,
+    "file": "sub-p001/nirs/sub-p001_task-handgrip_nirs.json (NIRSSourceOptodeCount; 1 distinct value(s) over 14 sidecars)"
+   },
+   "paper": {
+    "value": 10,
+    "quote": "We used a total of 12 optodes per hemisphere (10 sources and eight detectors in total) sampling at 12.5 Hz.",
+    "location": "page 4",
+    "source": "https://www.frontiersin.org/articles/10.3389/fnins.2020.00919/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fnins.2020.00919; page 4, paragraph 23 of text/nm000799__0.txt]"
+   },
+   "verdict": "disagree"
+  },
+  {
+   "fact": "placement.n_detectors",
+   "deposit": {
+    "value": 24,
+    "file": "sub-p001/nirs/sub-p001_task-handgrip_nirs.json (NIRSDetectorOptodeCount; 1 distinct value(s) over 14 sidecars)"
+   },
+   "paper": {
+    "value": 8,
+    "quote": "We used a total of 12 optodes per hemisphere (10 sources and eight detectors in total) sampling at 12.5 Hz.",
+    "location": "page 4",
+    "source": "https://www.frontiersin.org/articles/10.3389/fnins.2020.00919/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fnins.2020.00919; page 4, paragraph 23 of text/nm000799__0.txt]"
+   },
+   "verdict": "disagree"
+  },
+  {
+   "fact": "placement.n_channels",
+   "deposit": {
+    "value": 24,
+    "file": "sub-p001/nirs/sub-p001_task-handgrip_channels.tsv and the other *_channels.tsv (distinct source-detector pairs per file)"
+   },
+   "paper": {
+    "value": 24,
+    "quote": "An optode is a source-detector pair 3 cm apart from each other || We used a total of 12 optodes per hemisphere (10 sources and eight detectors in total)",
+    "location": "page 4",
+    "source": "https://www.frontiersin.org/articles/10.3389/fnins.2020.00919/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fnins.2020.00919; page 4, paragraph 23 of text/nm000799__0.txt]"
+   },
+   "verdict": "agree",
+   "note": "the paper calls a source-detector pair an 'optode': 12 per hemisphere = 24 channels"
+  },
+  {
+   "fact": "placement.sd_distance_mm",
+   "deposit": null,
+   "paper": {
+    "value": 30,
+    "quote": "An optode is a source-detector pair 3 cm apart from each other",
+    "location": "page 4",
+    "source": "https://www.frontiersin.org/articles/10.3389/fnins.2020.00919/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fnins.2020.00919; page 4, paragraph 23 of text/nm000799__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.system",
+   "deposit": {
+    "value": "Other (n/a)",
+    "file": "sub-p001/nirs/sub-p001_coordsystem.json (NIRSCoordinateSystem / Units)"
+   },
+   "paper": {
+    "value": "10-20",
+    "quote": "Each hemispherical grid was centered around the corresponding 10-20 system C3 and C4 location.",
+    "location": "page 4",
+    "source": "https://www.frontiersin.org/articles/10.3389/fnins.2020.00919/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fnins.2020.00919; page 4, paragraph 23 of text/nm000799__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.anchors_10_20",
+   "deposit": null,
+   "paper": {
+    "value": [
+     "C3",
+     "C4"
+    ],
+    "quote": "Each hemispherical grid was centered around the corresponding 10-20 system C3 and C4 location.",
+    "location": "page 4",
+    "source": "https://www.frontiersin.org/articles/10.3389/fnins.2020.00919/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fnins.2020.00919; page 4, paragraph 23 of text/nm000799__0.txt]"
+   },
+   "verdict": "fill",
+   "note": "C3/C4 located per subject at 20% of the pre-auricular distance from the midline; EEG reference Cz"
+  },
+  {
+   "fact": "placement.holder",
+   "deposit": null,
+   "paper": {
+    "value": "custom 3D-printed flexible-resin holder (5 x 5 grid per hemisphere, shared with EEG sensors)",
+    "quote": "A custom 3D printed (formlabs Form2, Formlabs Inc., Somerville, MA 02143 , USA) holder made of || Each holder consisted of a 5 × 5 grid of circular holes whose centers were 1.5 cm apart",
+    "location": "page 4",
+    "source": "https://www.frontiersin.org/articles/10.3389/fnins.2020.00919/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fnins.2020.00919; page 4, paragraph 23 of text/nm000799__0.txt] ; https://www.frontiersin.org/articles/10.3389/fnins.2020.00919/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fnins.2020.00919; page 4, paragraph 25 of text/nm000799__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.regions",
+   "deposit": null,
+   "paper": {
+    "value": [
+     "bilateral motor cortex"
+    ],
+    "quote": "arrangement covering the bilateral motor cortex",
+    "location": "page 4",
+    "source": "https://www.frontiersin.org/articles/10.3389/fnins.2020.00919/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fnins.2020.00919; page 4, paragraph 25 of text/nm000799__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.n",
+   "deposit": {
+    "value": 14,
+    "file": "sub-* folders (14); participants.tsv rows 14"
+   },
+   "paper": {
+    "value": 14,
+    "quote": "healthy, right-handed volunteers participated in the production of thi s data set",
+    "location": "page 2",
+    "source": "https://www.frontiersin.org/articles/10.3389/fnins.2020.00919/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fnins.2020.00919; page 2, paragraph 6 of text/nm000799__0.txt]"
+   },
+   "verdict": "agree",
+   "note": "Fourteen (N = 14) volunteers"
+  }
+ ],
+ "ethics": {
+  "committee": {
+   "value": "Imperial College London Research Ethics Committee",
+   "quote": "The studies involving human participants were reviewed and approved by Imperial College London Research Ethics Committee.",
+   "location": "page 8",
+   "source": "https://www.frontiersin.org/articles/10.3389/fnins.2020.00919/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fnins.2020.00919; page 8, paragraph 62 of text/nm000799__0.txt]"
+  },
+  "protocol_number": null,
+  "consent": {
+   "value": "written informed consent from all participants",
+   "quote": "all participants gave their written informed consent",
+   "location": "page 2",
+   "source": "https://www.frontiersin.org/articles/10.3389/fnins.2020.00919/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fnins.2020.00919; page 2, paragraph 6 of text/nm000799__0.txt]"
+  }
+ },
+ "name_check": {
+  "name": "fNIRS, EEG, EMG and force during hand grip in adults (Ortega et al. 2020)",
+  "parsed": {
+   "surname": "Ortega",
+   "year": 2020
+  },
+  "document_first_author": "Pablo Ortega",
+  "document_year": 2020,
+  "mismatches": []
+ },
+ "_paperenrich": {
+  "written_by": "paperenrich writer lane (subagent 9150a19c)",
+  "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
+  "withheld_paths": [],
+  "copy_licence": "CC-BY",
+  "quotes": "as matched",
+  "NIRSPlacementScheme_rule": {
+   "class": "descriptive",
+   "why": "custom/relative placement: short description from the facts-lane placement facts"
+  },
+  "cap_rule": "stated by the paper (facts-lane placement.holder)"
+ }
+}
