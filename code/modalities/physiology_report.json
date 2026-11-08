@@ -1,0 +1,645 @@
+{
+ "modality": "Physiology",
+ "date_policy": "unknown",
+ "line_noise_decision": null,
+ "skipped": [
+  {
+   "reason": "the paper states that the EOG of this participant is absent; the array in the release is not an EOG recording",
+   "source": "hygrip.h5:I/eog"
+  },
+  {
+   "reason": "grip force (PowerLab force transducer, volts) is the behavioural task signal (paper: \"Motor behavior was captured by the force sensor\"), not a requested modality",
+   "source": "hygrip.h5: frc of every group"
+  }
+ ],
+ "summary": {
+  "n": 14,
+  "subjects": 14,
+  "sync": {
+   "shared": 14
+  },
+  "hours": 5.442,
+  "sfreqs": [
+   50.0
+  ],
+  "files": 28
+ },
+ "items": [
+  {
+   "sub": "p001",
+   "ses": null,
+   "task": "handgrip",
+   "run": null,
+   "duration_s": 1411.86,
+   "units": {
+    "respiratory_V": {
+     "median_abs": 0.0005358162445385519,
+     "p5": -0.0011671176351233912,
+     "p95": 0.00120343866968373,
+     "median_abs_dev": 0.0005389150812985414
+    }
+   },
+   "sync": {
+    "n_a": 23,
+    "n_b": 23,
+    "tol_s": 0.15,
+    "matched": 23,
+    "offset_s": -32.526,
+    "drift_ppm": 15.4,
+    "fit_offset_s": -32.54,
+    "resid_ms_median": 17.89,
+    "resid_ms_max": 46.53,
+    "verdict": "shared",
+    "method": "Go-cue time stamps of the release (h5 brt events vs fNIRS events.tsv of the run)"
+   },
+   "recording": "breathing",
+   "columns": [
+    "respiratory"
+   ],
+   "note": "StartTime = offset of the breathing recording to the first fNIRS sample, from the Go-cue time stamps",
+   "files": [
+    "sub-p001_task-handgrip_recording-breathing_physio.tsv.gz",
+    "sub-p001_task-handgrip_recording-breathing_physio.json"
+   ],
+   "source": "hygrip.h5:A/brt",
+   "sampling_frequency": 50.0,
+   "n_samples": 70593,
+   "channel_types": {
+    "respiratory": "V"
+   },
+   "copy_data_bytes_equal": null
+  },
+  {
+   "sub": "p002",
+   "ses": null,
+   "task": "handgrip",
+   "run": null,
+   "duration_s": 1210.96,
+   "units": {
+    "respiratory_V": {
+     "median_abs": 0.0006700290687364661,
+     "p5": -0.0010566886763585383,
+     "p95": 0.0018155827136909152,
+     "median_abs_dev": 0.0004758754477210601
+    }
+   },
+   "sync": {
+    "n_a": 23,
+    "n_b": 23,
+    "tol_s": 0.15,
+    "matched": 23,
+    "offset_s": -14.9445,
+    "drift_ppm": -9.9,
+    "fit_offset_s": -14.9348,
+    "resid_ms_median": 18.32,
+    "resid_ms_max": 34.57,
+    "verdict": "shared",
+    "method": "Go-cue time stamps of the release (h5 brt events vs fNIRS events.tsv of the run)"
+   },
+   "recording": "breathing",
+   "columns": [
+    "respiratory"
+   ],
+   "note": "StartTime = offset of the breathing recording to the first fNIRS sample, from the Go-cue time stamps",
+   "files": [
+    "sub-p002_task-handgrip_recording-breathing_physio.tsv.gz",
+    "sub-p002_task-handgrip_recording-breathing_physio.json"
+   ],
+   "source": "hygrip.h5:B/brt",
+   "sampling_frequency": 50.0,
+   "n_samples": 60548,
+   "channel_types": {
+    "respiratory": "V"
+   },
+   "copy_data_bytes_equal": null
+  },
+  {
+   "sub": "p003",
+   "ses": null,
+   "task": "handgrip",
+   "run": null,
+   "duration_s": 1285.56,
+   "units": {
+    "respiratory_V": {
+     "median_abs": 0.00045147365926989956,
+     "p5": -0.0008912016193848137,
+     "p95": 0.0012026216308409893,
+     "median_abs_dev": 0.00043650131180015346
+    }
+   },
+   "sync": {
+    "n_a": 23,
+    "n_b": 23,
+    "tol_s": 0.15,
+    "matched": 23,
+    "offset_s": -7.7515,
+    "drift_ppm": -6.9,
+    "fit_offset_s": -7.7515,
+    "resid_ms_median": 16.23,
+    "resid_ms_max": 50.86,
+    "verdict": "shared",
+    "method": "Go-cue time stamps of the release (h5 brt events vs fNIRS events.tsv of the run)"
+   },
+   "recording": "breathing",
+   "columns": [
+    "respiratory"
+   ],
+   "note": "StartTime = offset of the breathing recording to the first fNIRS sample, from the Go-cue time stamps",
+   "files": [
+    "sub-p003_task-handgrip_recording-breathing_physio.tsv.gz",
+    "sub-p003_task-handgrip_recording-breathing_physio.json"
+   ],
+   "source": "hygrip.h5:C/brt",
+   "sampling_frequency": 50.0,
+   "n_samples": 64278,
+   "channel_types": {
+    "respiratory": "V"
+   },
+   "copy_data_bytes_equal": null
+  },
+  {
+   "sub": "p004",
+   "ses": null,
+   "task": "handgrip",
+   "run": null,
+   "duration_s": 1285.46,
+   "units": {
+    "respiratory_V": {
+     "median_abs": 0.0019234384240203043,
+     "p5": -0.002838529866340596,
+     "p95": 0.0037549954479867403,
+     "median_abs_dev": 0.0017179763987844605
+    }
+   },
+   "sync": {
+    "n_a": 23,
+    "n_b": 23,
+    "tol_s": 0.15,
+    "matched": 23,
+    "offset_s": -105.549,
+    "drift_ppm": -7.3,
+    "fit_offset_s": -105.5363,
+    "resid_ms_median": 19.16,
+    "resid_ms_max": 45.54,
+    "verdict": "shared",
+    "method": "Go-cue time stamps of the release (h5 brt events vs fNIRS events.tsv of the run)"
+   },
+   "recording": "breathing",
+   "columns": [
+    "respiratory"
+   ],
+   "note": "StartTime = offset of the breathing recording to the first fNIRS sample, from the Go-cue time stamps",
+   "files": [
+    "sub-p004_task-handgrip_recording-breathing_physio.tsv.gz",
+    "sub-p004_task-handgrip_recording-breathing_physio.json"
+   ],
+   "source": "hygrip.h5:D/brt",
+   "sampling_frequency": 50.0,
+   "n_samples": 64273,
+   "channel_types": {
+    "respiratory": "V"
+   },
+   "copy_data_bytes_equal": null
+  },
+  {
+   "sub": "p005",
+   "ses": null,
+   "task": "handgrip",
+   "run": null,
+   "duration_s": 1157.26,
+   "units": {
+    "respiratory_V": {
+     "median_abs": 0.0005833440762654231,
+     "p5": -0.0009242679262747905,
+     "p95": 0.0015847673514062684,
+     "median_abs_dev": 0.00039290464533662996
+    }
+   },
+   "sync": {
+    "n_a": 23,
+    "n_b": 23,
+    "tol_s": 0.15,
+    "matched": 23,
+    "offset_s": -11.613,
+    "drift_ppm": 2.5,
+    "fit_offset_s": -11.622,
+    "resid_ms_median": 23.53,
+    "resid_ms_max": 54.83,
+    "verdict": "shared",
+    "method": "Go-cue time stamps of the release (h5 brt events vs fNIRS events.tsv of the run)"
+   },
+   "recording": "breathing",
+   "columns": [
+    "respiratory"
+   ],
+   "note": "StartTime = offset of the breathing recording to the first fNIRS sample, from the Go-cue time stamps",
+   "files": [
+    "sub-p005_task-handgrip_recording-breathing_physio.tsv.gz",
+    "sub-p005_task-handgrip_recording-breathing_physio.json"
+   ],
+   "source": "hygrip.h5:E/brt",
+   "sampling_frequency": 50.0,
+   "n_samples": 57863,
+   "channel_types": {
+    "respiratory": "V"
+   },
+   "copy_data_bytes_equal": null
+  },
+  {
+   "sub": "p006",
+   "ses": null,
+   "task": "handgrip",
+   "run": null,
+   "duration_s": 1145.36,
+   "units": {
+    "respiratory_V": {
+     "median_abs": 0.0007823219774318247,
+     "p5": -0.0012458721083165433,
+     "p95": 0.0017267427363296729,
+     "median_abs_dev": 0.0006653890486215115
+    }
+   },
+   "sync": {
+    "n_a": 23,
+    "n_b": 23,
+    "tol_s": 0.15,
+    "matched": 23,
+    "offset_s": -5.6312,
+    "drift_ppm": 5.2,
+    "fit_offset_s": -5.6403,
+    "resid_ms_median": 26.42,
+    "resid_ms_max": 42.99,
+    "verdict": "shared",
+    "method": "Go-cue time stamps of the release (h5 brt events vs fNIRS events.tsv of the run)"
+   },
+   "recording": "breathing",
+   "columns": [
+    "respiratory"
+   ],
+   "note": "StartTime = offset of the breathing recording to the first fNIRS sample, from the Go-cue time stamps",
+   "files": [
+    "sub-p006_task-handgrip_recording-breathing_physio.tsv.gz",
+    "sub-p006_task-handgrip_recording-breathing_physio.json"
+   ],
+   "source": "hygrip.h5:F/brt",
+   "sampling_frequency": 50.0,
+   "n_samples": 57268,
+   "channel_types": {
+    "respiratory": "V"
+   },
+   "copy_data_bytes_equal": null
+  },
+  {
+   "sub": "p007",
+   "ses": null,
+   "task": "handgrip",
+   "run": null,
+   "duration_s": 1599.76,
+   "units": {
+    "respiratory_V": {
+     "median_abs": 0.0011394288138260578,
+     "p5": -0.0019110511916586733,
+     "p95": 0.0024514481542388376,
+     "median_abs_dev": 0.0010724685260432422
+    }
+   },
+   "sync": {
+    "n_a": 29,
+    "n_b": 29,
+    "tol_s": 0.15,
+    "matched": 29,
+    "offset_s": -9.0105,
+    "drift_ppm": 11.5,
+    "fit_offset_s": -9.0177,
+    "resid_ms_median": 17.3,
+    "resid_ms_max": 49.82,
+    "verdict": "shared",
+    "method": "Go-cue time stamps of the release (h5 brt events vs fNIRS events.tsv of the run)"
+   },
+   "recording": "breathing",
+   "columns": [
+    "respiratory"
+   ],
+   "note": "StartTime = offset of the breathing recording to the first fNIRS sample, from the Go-cue time stamps",
+   "files": [
+    "sub-p007_task-handgrip_recording-breathing_physio.tsv.gz",
+    "sub-p007_task-handgrip_recording-breathing_physio.json"
+   ],
+   "source": "hygrip.h5:G/brt",
+   "sampling_frequency": 50.0,
+   "n_samples": 79988,
+   "channel_types": {
+    "respiratory": "V"
+   },
+   "copy_data_bytes_equal": null
+  },
+  {
+   "sub": "p008",
+   "ses": null,
+   "task": "handgrip",
+   "run": null,
+   "duration_s": 1543.36,
+   "units": {
+    "respiratory_V": {
+     "median_abs": 0.0012987761976272529,
+     "p5": -0.002637041576891746,
+     "p95": 0.0035320706309539063,
+     "median_abs_dev": 0.001164311621269828
+    }
+   },
+   "sync": {
+    "n_a": 29,
+    "n_b": 29,
+    "tol_s": 0.15,
+    "matched": 29,
+    "offset_s": -6.3352,
+    "drift_ppm": 1.8,
+    "fit_offset_s": -6.3353,
+    "resid_ms_median": 17.78,
+    "resid_ms_max": 40.88,
+    "verdict": "shared",
+    "method": "Go-cue time stamps of the release (h5 brt events vs fNIRS events.tsv of the run)"
+   },
+   "recording": "breathing",
+   "columns": [
+    "respiratory"
+   ],
+   "note": "StartTime = offset of the breathing recording to the first fNIRS sample, from the Go-cue time stamps",
+   "files": [
+    "sub-p008_task-handgrip_recording-breathing_physio.tsv.gz",
+    "sub-p008_task-handgrip_recording-breathing_physio.json"
+   ],
+   "source": "hygrip.h5:H/brt",
+   "sampling_frequency": 50.0,
+   "n_samples": 77168,
+   "channel_types": {
+    "respiratory": "V"
+   },
+   "copy_data_bytes_equal": null
+  },
+  {
+   "sub": "p009",
+   "ses": null,
+   "task": "handgrip",
+   "run": null,
+   "duration_s": 1421.56,
+   "units": {
+    "respiratory_V": {
+     "median_abs": 0.0003778297976022234,
+     "p5": -0.0006851436713167089,
+     "p95": 0.0009972214370938682,
+     "median_abs_dev": 0.00032979615853555376
+    }
+   },
+   "sync": {
+    "n_a": 29,
+    "n_b": 29,
+    "tol_s": 0.15,
+    "matched": 29,
+    "offset_s": -14.142,
+    "drift_ppm": 8.2,
+    "fit_offset_s": -14.1539,
+    "resid_ms_median": 18.63,
+    "resid_ms_max": 61.69,
+    "verdict": "shared",
+    "method": "Go-cue time stamps of the release (h5 brt events vs fNIRS events.tsv of the run)"
+   },
+   "recording": "breathing",
+   "columns": [
+    "respiratory"
+   ],
+   "note": "StartTime = offset of the breathing recording to the first fNIRS sample, from the Go-cue time stamps",
+   "files": [
+    "sub-p009_task-handgrip_recording-breathing_physio.tsv.gz",
+    "sub-p009_task-handgrip_recording-breathing_physio.json"
+   ],
+   "source": "hygrip.h5:I/brt",
+   "sampling_frequency": 50.0,
+   "n_samples": 71078,
+   "channel_types": {
+    "respiratory": "V"
+   },
+   "copy_data_bytes_equal": null
+  },
+  {
+   "sub": "p010",
+   "ses": null,
+   "task": "handgrip",
+   "run": null,
+   "duration_s": 1528.46,
+   "units": {
+    "respiratory_V": {
+     "median_abs": 0.0005899839621637057,
+     "p5": -0.0009752884424773895,
+     "p95": 0.0013409411375002944,
+     "median_abs_dev": 0.0005397099614642605
+    }
+   },
+   "sync": {
+    "n_a": 29,
+    "n_b": 29,
+    "tol_s": 0.15,
+    "matched": 29,
+    "offset_s": -8.0968,
+    "drift_ppm": 9.2,
+    "fit_offset_s": -8.1062,
+    "resid_ms_median": 16.16,
+    "resid_ms_max": 45.79,
+    "verdict": "shared",
+    "method": "Go-cue time stamps of the release (h5 brt events vs fNIRS events.tsv of the run)"
+   },
+   "recording": "breathing",
+   "columns": [
+    "respiratory"
+   ],
+   "note": "StartTime = offset of the breathing recording to the first fNIRS sample, from the Go-cue time stamps",
+   "files": [
+    "sub-p010_task-handgrip_recording-breathing_physio.tsv.gz",
+    "sub-p010_task-handgrip_recording-breathing_physio.json"
+   ],
+   "source": "hygrip.h5:J/brt",
+   "sampling_frequency": 50.0,
+   "n_samples": 76423,
+   "channel_types": {
+    "respiratory": "V"
+   },
+   "copy_data_bytes_equal": null
+  },
+  {
+   "sub": "p011",
+   "ses": null,
+   "task": "handgrip",
+   "run": null,
+   "duration_s": 1476.6,
+   "units": {
+    "respiratory_V": {
+     "median_abs": 0.0008488114365999694,
+     "p5": -0.0015922738863231986,
+     "p95": 0.0019762299432404228,
+     "median_abs_dev": 0.000813951794211382
+    }
+   },
+   "sync": {
+    "n_a": 29,
+    "n_b": 29,
+    "tol_s": 0.15,
+    "matched": 29,
+    "offset_s": -8.8542,
+    "drift_ppm": 20.9,
+    "fit_offset_s": -8.8719,
+    "resid_ms_median": 11.59,
+    "resid_ms_max": 57.04,
+    "verdict": "shared",
+    "method": "Go-cue time stamps of the release (h5 brt events vs fNIRS events.tsv of the run)"
+   },
+   "recording": "breathing",
+   "columns": [
+    "respiratory"
+   ],
+   "note": "StartTime = offset of the breathing recording to the first fNIRS sample, from the Go-cue time stamps",
+   "files": [
+    "sub-p011_task-handgrip_recording-breathing_physio.tsv.gz",
+    "sub-p011_task-handgrip_recording-breathing_physio.json"
+   ],
+   "source": "hygrip.h5:K/brt",
+   "sampling_frequency": 50.0,
+   "n_samples": 73830,
+   "channel_types": {
+    "respiratory": "V"
+   },
+   "copy_data_bytes_equal": null
+  },
+  {
+   "sub": "p012",
+   "ses": null,
+   "task": "handgrip",
+   "run": null,
+   "duration_s": 1481.86,
+   "units": {
+    "respiratory_V": {
+     "median_abs": 0.0011960818416338322,
+     "p5": -0.0018733506819237503,
+     "p95": 0.002539182183719346,
+     "median_abs_dev": 0.0010730497563454235
+    }
+   },
+   "sync": {
+    "n_a": 29,
+    "n_b": 29,
+    "tol_s": 0.15,
+    "matched": 29,
+    "offset_s": -8.6382,
+    "drift_ppm": 16.7,
+    "fit_offset_s": -8.6552,
+    "resid_ms_median": 22.68,
+    "resid_ms_max": 51.85,
+    "verdict": "shared",
+    "method": "Go-cue time stamps of the release (h5 brt events vs fNIRS events.tsv of the run)"
+   },
+   "recording": "breathing",
+   "columns": [
+    "respiratory"
+   ],
+   "note": "StartTime = offset of the breathing recording to the first fNIRS sample, from the Go-cue time stamps",
+   "files": [
+    "sub-p012_task-handgrip_recording-breathing_physio.tsv.gz",
+    "sub-p012_task-handgrip_recording-breathing_physio.json"
+   ],
+   "source": "hygrip.h5:L/brt",
+   "sampling_frequency": 50.0,
+   "n_samples": 74093,
+   "channel_types": {
+    "respiratory": "V"
+   },
+   "copy_data_bytes_equal": null
+  },
+  {
+   "sub": "p013",
+   "ses": null,
+   "task": "handgrip",
+   "run": null,
+   "duration_s": 1537.26,
+   "units": {
+    "respiratory_V": {
+     "median_abs": 0.00047692613575957016,
+     "p5": -0.0009680307748102831,
+     "p95": 0.001275084185608408,
+     "median_abs_dev": 0.00044903961014436974
+    }
+   },
+   "sync": {
+    "n_a": 29,
+    "n_b": 29,
+    "tol_s": 0.15,
+    "matched": 29,
+    "offset_s": -58.5923,
+    "drift_ppm": 2.5,
+    "fit_offset_s": -58.5963,
+    "resid_ms_median": 22.72,
+    "resid_ms_max": 36.78,
+    "verdict": "shared",
+    "method": "Go-cue time stamps of the release (h5 brt events vs fNIRS events.tsv of the run)"
+   },
+   "recording": "breathing",
+   "columns": [
+    "respiratory"
+   ],
+   "note": "StartTime = offset of the breathing recording to the first fNIRS sample, from the Go-cue time stamps",
+   "files": [
+    "sub-p013_task-handgrip_recording-breathing_physio.tsv.gz",
+    "sub-p013_task-handgrip_recording-breathing_physio.json"
+   ],
+   "source": "hygrip.h5:M/brt",
+   "sampling_frequency": 50.0,
+   "n_samples": 76863,
+   "channel_types": {
+    "respiratory": "V"
+   },
+   "copy_data_bytes_equal": null
+  },
+  {
+   "sub": "p014",
+   "ses": null,
+   "task": "handgrip",
+   "run": null,
+   "duration_s": 1505.6,
+   "units": {
+    "respiratory_V": {
+     "median_abs": 0.000817061480499894,
+     "p5": -0.0016285196575868332,
+     "p95": 0.002075545097654956,
+     "median_abs_dev": 0.0007396359714005169
+    }
+   },
+   "sync": {
+    "n_a": 29,
+    "n_b": 29,
+    "tol_s": 0.15,
+    "matched": 29,
+    "offset_s": -13.3197,
+    "drift_ppm": -3.8,
+    "fit_offset_s": -13.314,
+    "resid_ms_median": 18.29,
+    "resid_ms_max": 48.01,
+    "verdict": "shared",
+    "method": "Go-cue time stamps of the release (h5 brt events vs fNIRS events.tsv of the run)"
+   },
+   "recording": "breathing",
+   "columns": [
+    "respiratory"
+   ],
+   "note": "StartTime = offset of the breathing recording to the first fNIRS sample, from the Go-cue time stamps",
+   "files": [
+    "sub-p014_task-handgrip_recording-breathing_physio.tsv.gz",
+    "sub-p014_task-handgrip_recording-breathing_physio.json"
+   ],
+   "source": "hygrip.h5:N/brt",
+   "sampling_frequency": 50.0,
+   "n_samples": 75280,
+   "channel_types": {
+    "respiratory": "V"
+   },
+   "copy_data_bytes_equal": null
+  }
+ ]
+}

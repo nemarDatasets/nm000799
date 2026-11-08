@@ -1,0 +1,13 @@
+{
+    "SamplingFrequency": 50.0,
+    "StartTime": -8.097,
+    "Columns": [
+        "respiratory"
+    ],
+    "respiratory": {
+        "Units": "V",
+        "Description": "chest-strap breathing sensor (variable resistor in an elastic strap at the level of the xiphoid process), PowerLab 4/25T, recorded at 1 kHz and low-pass filtered and downsampled to 50 Hz by the authors (paper Methods); release attribute brt_units volts"
+    },
+    "Manufacturer": "ADInstruments",
+    "ManufacturersModelName": "PowerLab 4/25T"
+}

@@ -1,0 +1,29 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+C3 sup-antcor	EEG	µV	0.0	500.0	EEG electrode at hybrid site 'C3 sup-antcor' (release scalp_chan_name 1), between the source and detector of fNIRS channel S1_D1 of this copy; reference Cz	1000.0	good	n/a
+C3 sup-poscor	EEG	µV	0.0	500.0	EEG electrode at hybrid site 'C3 sup-poscor' (release scalp_chan_name 2), between the source and detector of fNIRS channel S2_D2 of this copy; reference Cz	1000.0	good	n/a
+C3 suphor-ant	EEG	µV	0.0	500.0	EEG electrode at hybrid site 'C3 suphor-ant' (release scalp_chan_name 3), between the source and detector of fNIRS channel S3_D3 of this copy; reference Cz	1000.0	good	n/a
+C3 suphor-cor	EEG	µV	0.0	500.0	EEG electrode at hybrid site 'C3 suphor-cor' (release scalp_chan_name 4), between the source and detector of fNIRS channel S4_D4 of this copy; reference Cz	1000.0	good	n/a
+C3 suphor-pos	EEG	µV	0.0	500.0	EEG electrode at hybrid site 'C3 suphor-pos' (release scalp_chan_name 5), between the source and detector of fNIRS channel S5_D5 of this copy; reference Cz	1000.0	good	n/a
+C3 hor-antcor	EEG	µV	0.0	500.0	EEG electrode at hybrid site 'C3 hor-antcor' (release scalp_chan_name 6), between the source and detector of fNIRS channel S6_D6 of this copy; reference Cz	1000.0	good	n/a
+C3 hor-poscor	EEG	µV	0.0	500.0	EEG electrode at hybrid site 'C3 hor-poscor' (release scalp_chan_name 7), between the source and detector of fNIRS channel S7_D7 of this copy; reference Cz	1000.0	good	n/a
+C3 infhor-ant	EEG	µV	0.0	500.0	EEG electrode at hybrid site 'C3 infhor-ant' (release scalp_chan_name 8), between the source and detector of fNIRS channel S8_D8 of this copy; reference Cz	1000.0	good	n/a
+C3 infhor-cor	EEG	µV	0.0	500.0	EEG electrode at hybrid site 'C3 infhor-cor' (release scalp_chan_name 9), between the source and detector of fNIRS channel S9_D9 of this copy; reference Cz	1000.0	good	n/a
+C3 infhor-pos	EEG	µV	0.0	500.0	EEG electrode at hybrid site 'C3 infhor-pos' (release scalp_chan_name 10), between the source and detector of fNIRS channel S10_D10 of this copy; reference Cz	1000.0	good	n/a
+C3 inf-antcor	EEG	µV	0.0	500.0	EEG electrode at hybrid site 'C3 inf-antcor' (release scalp_chan_name 11), between the source and detector of fNIRS channel S11_D11 of this copy; reference Cz	1000.0	good	n/a
+C3 inf-poscor	EEG	µV	0.0	500.0	EEG electrode at hybrid site 'C3 inf-poscor' (release scalp_chan_name 12), between the source and detector of fNIRS channel S12_D12 of this copy; reference Cz	1000.0	good	n/a
+C4 sup-antcor	EEG	µV	0.0	500.0	EEG electrode at hybrid site 'C4 sup-antcor' (release scalp_chan_name 13), between the source and detector of fNIRS channel S13_D13 of this copy; reference Cz	1000.0	good	n/a
+C4 sup-poscor	EEG	µV	0.0	500.0	EEG electrode at hybrid site 'C4 sup-poscor' (release scalp_chan_name 14), between the source and detector of fNIRS channel S14_D14 of this copy; reference Cz	1000.0	good	n/a
+C4 suphor-ant	EEG	µV	0.0	500.0	EEG electrode at hybrid site 'C4 suphor-ant' (release scalp_chan_name 15), between the source and detector of fNIRS channel S15_D15 of this copy; reference Cz	1000.0	good	n/a
+C4 suphor-cor	EEG	µV	0.0	500.0	EEG electrode at hybrid site 'C4 suphor-cor' (release scalp_chan_name 16), between the source and detector of fNIRS channel S16_D16 of this copy; reference Cz	1000.0	good	n/a
+C4 suphor-pos	EEG	µV	0.0	500.0	EEG electrode at hybrid site 'C4 suphor-pos' (release scalp_chan_name 17), between the source and detector of fNIRS channel S17_D17 of this copy; reference Cz	1000.0	good	n/a
+C4 hor-antcor	EEG	µV	0.0	500.0	EEG electrode at hybrid site 'C4 hor-antcor' (release scalp_chan_name 18), between the source and detector of fNIRS channel S18_D18 of this copy; reference Cz	1000.0	good	n/a
+C4 hor-poscor	EEG	µV	0.0	500.0	EEG electrode at hybrid site 'C4 hor-poscor' (release scalp_chan_name 19), between the source and detector of fNIRS channel S19_D19 of this copy; reference Cz	1000.0	good	n/a
+C4 infhor-ant	EEG	µV	0.0	500.0	EEG electrode at hybrid site 'C4 infhor-ant' (release scalp_chan_name 20), between the source and detector of fNIRS channel S20_D20 of this copy; reference Cz	1000.0	good	n/a
+C4 infhor-cor	EEG	µV	0.0	500.0	EEG electrode at hybrid site 'C4 infhor-cor' (release scalp_chan_name 21), between the source and detector of fNIRS channel S21_D21 of this copy; reference Cz	1000.0	good	n/a
+C4 infhor-pos	EEG	µV	0.0	500.0	EEG electrode at hybrid site 'C4 infhor-pos' (release scalp_chan_name 22), between the source and detector of fNIRS channel S22_D22 of this copy; reference Cz	1000.0	good	n/a
+C4 inf-antcor	EEG	µV	0.0	500.0	EEG electrode at hybrid site 'C4 inf-antcor' (release scalp_chan_name 23), between the source and detector of fNIRS channel S23_D23 of this copy; reference Cz	1000.0	good	n/a
+C4 inf-poscor	EEG	µV	0.0	500.0	EEG electrode at hybrid site 'C4 inf-poscor' (release scalp_chan_name 24), between the source and detector of fNIRS channel S24_D24 of this copy; reference Cz	1000.0	good	n/a
+EMG_left_ant	EMG	µV	0.0	500.0	bipolar surface EMG over the flexor digitorum superficialis, left forearm, anterior face (release emg row 1; actiCHamp aux input)	1000.0	good	n/a
+EMG_left_post	EMG	µV	0.0	500.0	bipolar surface EMG over the flexor digitorum superficialis, left forearm, posterior face (release emg row 2; actiCHamp aux input)	1000.0	good	n/a
+EMG_right_ant	EMG	µV	0.0	500.0	bipolar surface EMG over the flexor digitorum superficialis, right forearm, anterior face (release emg row 3; actiCHamp aux input)	1000.0	good	n/a
+EMG_right_post	EMG	µV	0.0	500.0	bipolar surface EMG over the flexor digitorum superficialis, right forearm, posterior face (release emg row 4; actiCHamp aux input)	1000.0	good	n/a

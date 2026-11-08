@@ -19,6 +19,12 @@
       "Version": "6c6895473c",
       "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
       "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+    },
+    {
+      "Name": "fnirs_modal modality complement (ieeg-discovery-agent, scripts/fnirs_modal)",
+      "Version": "bbec9f3add",
+      "CodeURL": "https://github.com/eegdash/ieeg-discovery-agent/tree/fnirs-modal-1108/scripts/fnirs_modal",
+      "Description": "Adds the EEG, Physiology recordings of the same public release to this private NEMAR copy (BIDS 1.10 datatypes; fNIRS files unchanged)."
     }
   ],
   "SourceDatasets": [
@@ -30,5 +36,6 @@
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3389/fnins.2020.00919).",
   "EthicsApprovals": [
     "The studies involving human participants were reviewed and approved by Imperial College London Research Ethics Committee."
-  ]
+  ],
+  "DatasetVersion": "1.0.3"
 }

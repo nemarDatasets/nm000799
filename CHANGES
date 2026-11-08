@@ -1,3 +1,5 @@
+1.0.3
+  - Added EEG and physiology: 14 BrainVision recordings (14 subjects, one per fNIRS run; 24 EEG, 4 EMG and 1 EOG channel of the same amplifier, from hygrip.h5) under sub-*/eeg/ with events from the release time stamps, and 14 breathing recordings as *_recording-breathing_physio.tsv.gz under sub-*/nirs/ (StartTime from the shared time stamps); code/modalities/ (converter and reports); README sections 'EEG (added to this copy)' and 'Physiology (added to this copy)'; dataset_description GeneratedBy entry for the conversion.
 1.0.2
   - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit e629b1754d19; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
   - sourcedata/paper/ added: 10.3389_fnins.2020.00919.txt (CC-BY).
