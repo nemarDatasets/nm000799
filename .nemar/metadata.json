@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS, EEG, EMG and force during hand grip in adults (Ortega et al. 2020)",
-  "description": "This dataset provides fNIRS recordings from 14 healthy, right-handed adults performing a bimanual grip force control task (HYGRIP), converted to BIDS-NIRS in SNIRF format. The original release also includes EEG, EMG, force and breathing signals, which were not converted here. This copy contains continuous-wave raw light-intensity channels at two wavelengths (760 and 850 nm) sampled at 12.5 Hz, along with task event markers.",
-  "methods_description": "fNIRS was recorded with a NIRScout system at 12.5 Hz using two wavelengths (760 and 850 nm) and 24 channels over the C3 and C4 scalp areas at 3 cm source-detector distance. Participants performed a handgrip task that tracked a visually displayed, dynamically varying force signal. The original signals were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains fNIRS recordings from 14 healthy, right-handed adults performing a unimanual dynamic grip force task (HYGRIP). The original release also covers EEG, EMG, force and breathing signals. This BIDS-NIRS copy converts only the raw continuous-wave fNIRS light-intensity data (24 channels, 760/850 nm, 12.5 Hz, NIRScout) to SNIRF, together with task event markers. The aim is to characterize neurobehavioral signals during bimanual and unimanual grip force control.",
+  "methods_description": "fNIRS was recorded with a NIRScout (NIRx) system at 760 and 850 nm and a 12.5 Hz sampling rate, using 12 channels over each hemisphere (C3 and C4 regions) at 3 cm source-detector distance. Participants performed a visually guided dynamic grip force task. Raw light-intensity tables were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "MIT",
   "dataset_type": "raw",
   "authors": {
@@ -26,17 +26,20 @@
       "term": "EMG"
     },
     {
-      "term": "Hand Strength",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D018737"
-    },
-    {
-      "term": "grip force control"
+      "term": "grip force"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "Hand Strength",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D018737"
+    },
+    {
+      "term": "motor control"
     }
   ],
   "related_identifiers": [
@@ -82,5 +85,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "df3adf71125bdc3a3b12a4888c43613d4b9621b8326deefbedf58ad47e7091be"
+  "source_hash": "b71929b49fc9980e401c57a2e2efc7a3aa70d5139d22c28580ad62359ea43279"
 }
