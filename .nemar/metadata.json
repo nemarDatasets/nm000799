@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS, EEG, EMG and force during hand grip in adults (Ortega et al. 2020)",
-  "description": "Multimodal recordings from 14 healthy right-handed adults performing a bimanual grip force control task (HYGRIP). The dataset combines fNIRS (raw CW amplitude at 760 and 850 nm), 24-channel EEG, surface EMG, EOG and the visually displayed force task signal. This is a BIDS-NIRS (SNIRF) conversion with added EEG and physiology recordings, derived from the public figshare release.",
-  "methods_description": "fNIRS was recorded with a NIRScout system (12.5 Hz, 3 cm source-detector distance, 24 channels over the sensorimotor cortex). EEG, EMG and EOG were recorded with a Brain Products actiCHamp amplifier at 4 kHz, then low-pass filtered and downsampled to 1 kHz. Participants performed a handgrip force-tracking task with a dynamically varying force target.",
+  "description": "Multimodal recordings from 14 healthy, right-handed adults performing a bimanual hand grip force control task (HYGRIP). The dataset combines fNIRS (converted to SNIRF), EEG, EMG, EOG and breathing signals with the visually displayed, dynamically varying force task signal. This BIDS copy is derived from the public figshare release and supports study of neurobehavioral signals during grip force control.",
+  "methods_description": "fNIRS was recorded with a NIRScout system (760 and 850 nm, 12.5 Hz, 24 channels). EEG, EMG and EOG were recorded with a Brain Products actiCHamp amplifier at 4 kHz and downsampled to 1 kHz. Participants performed a bimanual grip force control task. Raw light-intensity data were converted to SNIRF and BrainVision formats for BIDS.",
   "license": "MIT",
   "dataset_type": "raw",
   "authors": {
@@ -26,6 +26,11 @@
       "term": "EMG"
     },
     {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
       "term": "Hand Strength",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D018737"
@@ -34,12 +39,7 @@
       "term": "grip force"
     },
     {
-      "term": "motor control"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "neurovascular coupling"
     }
   ],
   "related_identifiers": [
@@ -90,5 +90,10 @@
     ".vmrk",
     ".zip"
   ],
-  "source_hash": "6f87c5f566069b282f220139f39ad00a2a5dc5ca1fbbc60acd06c30cbb889578"
+  "funding_references": [
+    {
+      "funder_name": "Engineering and Physical Sciences Research Council"
+    }
+  ],
+  "source_hash": "81c686e2a45a8716c84ffa39a3337208c655e16a61d1857942f96295fac0a403"
 }
