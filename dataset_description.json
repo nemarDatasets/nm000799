@@ -37,5 +37,8 @@
   "EthicsApprovals": [
     "The studies involving human participants were reviewed and approved by Imperial College London Research Ethics Committee."
   ],
-  "DatasetVersion": "1.0.3"
+  "DatasetVersion": "1.0.3",
+  "Funding": [
+    "Engineering and Physical Sciences Research Council"
+  ]
 }

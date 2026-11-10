@@ -1,3 +1,7 @@
+1.0.4
+  - Track 2 enrichment (Bruno 2026-11-09), missing values only: nothing already in the deposit was changed.
+  - dataset_description.json: Funding added (1 entry), copied verbatim (funder and award) from the Crossref record of the dataset paper (doi:10.3389/fnins.2020.00919).
+
 1.0.3
   - Added EEG and physiology: 14 BrainVision recordings (14 subjects, one per fNIRS run; 24 EEG, 4 EMG and 1 EOG channel of the same amplifier, from hygrip.h5) under sub-*/eeg/ with events from the release time stamps, and 14 breathing recordings as *_recording-breathing_physio.tsv.gz under sub-*/nirs/ (StartTime from the shared time stamps); code/modalities/ (converter and reports); README sections 'EEG (added to this copy)' and 'Physiology (added to this copy)'; dataset_description GeneratedBy entry for the conversion.
 1.0.2

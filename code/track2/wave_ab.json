@@ -1,0 +1,39 @@
+{
+ "base": "828c8d992150222035a766bdf7145471a5e22199",
+ "rule": "missing values only; values already in the deposit are never changed; disagreements are counted only",
+ "wave_a_funding": {
+  "fetched": [
+   {
+    "doi": "10.6084/m9.figshare.12383639.v3",
+    "http": 200,
+    "kind": "datacite",
+    "role": "dataset",
+    "sha256": "ca31da4e134219c85ff0575fc7c8bafe389bcddf4062bc187a6efd0baafca54d",
+    "utc": "2026-11-09T17:30:11Z"
+   },
+   {
+    "doi": "10.3389/fnins.2020.00919",
+    "http": 200,
+    "kind": "crossref",
+    "role": "paper",
+    "sha256": "9a7a206b84db1010877c4f902a2f26abb57ae6f305e60afc3f2e0f09f30f14b0",
+    "utc": "2026-11-09T17:30:11Z"
+   }
+  ],
+  "n": 1,
+  "sources": [
+   "crossref:10.3389/fnins.2020.00919 (paper record, association confirmed)"
+  ],
+  "status": "added"
+ },
+ "wave_b": {
+  "files": [],
+  "source": "the SNIRF file next to each channels.tsv: /nirs/data1 measurementList dataUnit (units, copied only when it is one of A, M, M*cm, M*m, M*mm, V, W, mA, mM, mM*cm, mM*m, mM*mm, mV, mW, mmol/L, mmol/l, mol/L, mol/l, nA, nM, nV, nW, pA, uA, uM, uM*cm, uM*m, uM*mm, uV, uW, umol/L, umol/l) and /nirs/probe/wavelengths[wavelengthIndex] (wavelength_nominal, wavelength-typed rows only)",
+  "totals": {
+   "map_names-exact": 14,
+   "rows_mapped": 672,
+   "units_na": 672
+  }
+ },
+ "written_by": "fnirs_bids.track2 build-ab (private NEMAR enrichment, Track 2 waves A+B)"
+}
