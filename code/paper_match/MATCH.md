@@ -2,7 +2,7 @@
 
 - Paper: Pablo Ortega (first author) (2020). HYGRIP: Full-Stack Characterization of Neurobehavioral Signals (fNIRS, EEG, EMG, Force, and Breathing) During a Bimanual Grip Force Control Task. Frontiers in Neuroscience. https://doi.org/10.3389/fnins.2020.00919
 - Association: confirmed (data statement: raw data (14 subjects) at a doi footnote (figshare hygrip) / deposit ReferencesAndLinks https://doi.org/10.6084/m9.figshare.12383639.v3 (hygrip. [...]; N: 14 healthy right-handed volunteers / deposit 14 sub-* folders, 14 recordings; task: unimanual dynamic grip force task (HYGRIP) / deposit TaskName handgrip; device: NIRScout (NIRx), 760/850 nm, 12.5 Hz, 12 channels per hemisphere / deposit NIRScout (NIRx), 12.5 Hz, 760/850; 24 pairs (table export, channel = column); authors: Ortega P, Zhao T, Faisal AA (Frontiers in Neuroscience) / deposit Authors: Ortega, Pablo; Zhao, Tong; Faisal, Aldo A).
-- Match made by the facts lane against commit e629b1754d19972f15204052bfc76c398005e6d0; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit e629b1754d19 of this dataset.
 - Licence of the copy used: CC-BY.
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
