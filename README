@@ -1,4 +1,6 @@
-# fNIRS, EEG, EMG and force during hand grip in adults (Ortega et al. 2020)
+# fNIRS, EEG, EMG, EOG, grip force and respiration during a grip force control task in healthy adults (Ortega et al. 2020)
+
+[![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.3389%2Ffnins.2020.00919-blue)](https://doi.org/10.3389/fnins.2020.00919)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 

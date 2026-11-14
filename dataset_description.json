@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS, EEG, EMG and force during hand grip in adults (Ortega et al. 2020)",
+  "Name": "fNIRS, EEG, EMG, EOG, grip force and respiration during a grip force control task in healthy adults (Ortega et al. 2020)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "MIT",
@@ -17,7 +17,7 @@
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "6c6895473c",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "CodeURL": "https://github.com/nemarDatasets/nm000799/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
     },
     {

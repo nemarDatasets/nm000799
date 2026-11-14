@@ -1,3 +1,8 @@
+1.0.7
+  - Name changed to "fNIRS, EEG, EMG, EOG, grip force and respiration during a grip force control task in healthy adults (Ortega et al. 2020)" (was "fNIRS, EEG, EMG and force during hand grip in adults (Ortega et al. 2020)"); README title updated to match
+  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+  - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
+
 1.0.6
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 
