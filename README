@@ -39,7 +39,6 @@ Complete data-set, that comprises the task signal (a dynamically varying force s
 - Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 14 of 14 converted files open with mne.io.read_raw_snirf (MNE-Python).
-- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
 - Notes from the readers: channel labels in the source (@scalp_chan_name, channel order): C3 sup-antcor, C3 sup-poscor, C3 suphor-ant, C3 suphor-cor, C3 suphor-pos, C3 hor-antcor, C3 hor-poscor, C3 infhor-ant, C3 infhor-cor, C3 infhor-pos, C3 inf-antcor, C3 inf-poscor, C4 sup-antcor, C4 sup-poscor, C4 suphor-ant, C4 suphor-cor, C4 suphor-pos, C4 hor-antcor, C4 hor-poscor, C4 infhor-ant, C4 infhor-cor, C4 infhor-pos, C4 inf-antcor, C4 inf-poscor; fs 12.5 Hz from @oi1_sfreq; signal arrays without a probe layout: source/detector indices are the channel numbers; stimulus names mapped to one spelling per trigger code (dataset config trial_type_map).
 
 ## Optode positions
