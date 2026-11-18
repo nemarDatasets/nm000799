@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS, EEG, EMG, EOG, grip force and respiration during a grip force control task in healthy adults (Ortega et al. 2020)",
-  "description": "Multimodal recordings from 14 healthy right-handed adults performing a bimanual grip force control task. The dataset combines fNIRS (CW amplitude, 24 channels over sensorimotor cortex) with EEG, EMG, EOG, grip force and respiration signals. This is a BIDS-NIRS conversion with added EEG and physiology data of the public HYGRIP release.",
-  "methods_description": "fNIRS was recorded with a NIRScout system at 12.5 Hz (760 and 850 nm, 3 cm source-detector distance). EEG, EMG and EOG were acquired with a Brain Products actiCHamp amplifier at 4 kHz, then low-pass filtered and downsampled to 1 kHz. Each of the 24 EEG electrodes sits between an fNIRS source-detector pair, with Cz as reference. Bipolar surface EMG was recorded over the flexor digitorum superficialis of both forearms, and vertical EOG over the right eye.",
+  "description": "This dataset contains simultaneous fNIRS, EEG, EMG, EOG, grip force and respiration recordings from 14 healthy right-handed adults performing a bimanual grip force control task, in which a dynamically varying force target was displayed visually. It is a BIDS-NIRS (SNIRF) conversion of the public HYGRIP release, with EEG and physiological recordings added. The data support study of neurobehavioral and neurovascular signals during motor force control.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRScout system (760 and 850 nm, 12.5 Hz, 3 cm source-detector distance, 24 channels over bilateral sensorimotor areas). EEG, EMG and EOG were recorded with a Brain Products actiCHamp amplifier at 4 kHz, then low-pass filtered and downsampled to 1 kHz. EEG electrodes were placed between fNIRS source-detector pairs, with Cz as reference.",
   "license": "MIT",
   "dataset_type": "raw",
   "authors": {
@@ -26,20 +26,20 @@
       "term": "EMG"
     },
     {
-      "term": "Electrooculography",
+      "term": "grip force"
+    },
+    {
+      "term": "motor control"
+    },
+    {
+      "term": "Electromyography",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004585"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     },
     {
-      "term": "Hand Strength",
+      "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D018737"
-    },
-    {
-      "term": "grip force control"
-    },
-    {
-      "term": "respiration"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -95,5 +95,5 @@
     ".vmrk",
     ".zip"
   ],
-  "source_hash": "3809c7f9fc2fc98340e7b4f1d3b44cafde4be04305d05cb628566e32cc2b4993"
+  "source_hash": "b70e78792dcf1734a9741065b232bbf89b67ccceb1e77d826d50a9dbb756e23c"
 }
