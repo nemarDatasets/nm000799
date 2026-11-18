@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS, EEG, EMG, EOG, grip force and respiration during a grip force control task in healthy adults (Ortega et al. 2020)",
-  "description": "Multimodal recordings from 14 healthy right-handed adults performing a bimanual grip force control task. The dataset includes fNIRS (raw light intensity at two wavelengths, 24 channels, 12.5 Hz), 24-channel EEG, EMG, EOG, grip force and respiration signals. This is a BIDS-NIRS conversion of the public HYGRIP release, with EEG and physiology recordings added.",
-  "methods_description": "fNIRS was recorded with a NIRScout system (760 and 850 nm, 3 cm source-detector distance) at 12.5 Hz. EEG, EMG and EOG were recorded with a Brain Products actiCHamp amplifier at 4 kHz, then low-pass filtered and downsampled to 1 kHz. EEG electrodes were placed between fNIRS source-detector pairs over bilateral sensorimotor areas. Participants performed a visually guided grip force control task.",
+  "description": "Multimodal recordings from 14 healthy right-handed adults performing a bimanual grip force control task. The dataset combines fNIRS, EEG, EMG, EOG, grip force and respiration signals (HYGRIP). This NEMAR copy converts the public figshare release to BIDS, with fNIRS stored as SNIRF and EEG and physiological channels added.",
+  "methods_description": "fNIRS was recorded with a NIRScout system (760 and 850 nm, 12.5 Hz, 24 channels over bilateral motor areas). EEG, EMG and EOG were recorded with a Brain Products actiCHamp amplifier at 4 kHz, low-pass filtered and downsampled to 1 kHz. Participants performed a grip force control task that tracked a dynamically varying visual force signal.",
   "license": "MIT",
   "dataset_type": "raw",
   "authors": {
@@ -31,12 +31,12 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004585"
     },
     {
-      "term": "grip force"
-    },
-    {
       "term": "Hand Strength",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D018737"
+    },
+    {
+      "term": "grip force control"
     },
     {
       "term": "respiration"
@@ -95,5 +95,5 @@
     ".vmrk",
     ".zip"
   ],
-  "source_hash": "edff31b8ce1f2ffbef749f758e1f17f1dd3dc46c939835ec55cba0dcbd1af526"
+  "source_hash": "71eed5f67fa5fe935a41cb0bc3adcc7db099e4ceeaafa4b92447d4489fa49764"
 }
