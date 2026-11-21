@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS, EEG, EMG, EOG, grip force and respiration during a grip force control task in healthy adults (Ortega et al. 2020)",
-  "description": "Multimodal recordings from 14 healthy right-handed adults performing a bimanual grip force control task (HYGRIP). The dataset combines fNIRS (CW amplitude at 760 and 850 nm), 24-channel EEG, forearm EMG, vertical EOG, grip force and respiration. It is a BIDS-NIRS conversion of a public figshare release, with EEG and physiology recordings added to the same deposit.",
-  "methods_description": "fNIRS was recorded with a NIRScout system at 12.5 Hz (760 and 850 nm, 3 cm source-detector distance) over 24 channels near C3 and C4. EEG, EMG and EOG were recorded with a Brain Products actiCHamp amplifier at 4 kHz, then low-pass filtered and downsampled to 1 kHz. Participants performed a dynamically varying grip force tracking task with visual feedback.",
+  "description": "Multimodal recordings from 14 healthy right-handed adults performing a bimanual grip force control task. The dataset combines fNIRS (raw CW amplitude at 760 and 850 nm), 24-channel EEG, forearm EMG, vertical EOG, grip force and respiration. It is converted to BIDS-NIRS (SNIRF) with added EEG and physiology recordings, and supports study of neurobehavioral signals during force control.",
+  "methods_description": "fNIRS was recorded with a NIRScout system at 12.5 Hz (760 and 850 nm, 3 cm source-detector distance) over 24 channels. EEG, EMG and EOG were recorded with a Brain Products actiCHamp amplifier at 4 kHz, then low-pass filtered and downsampled to 1 kHz. Participants performed a handgrip task following a dynamically varying visual force signal.",
   "license": "MIT",
   "dataset_type": "raw",
   "authors": {
@@ -23,9 +23,12 @@
       "term": "EEG"
     },
     {
-      "term": "Electromyography",
+      "term": "EMG"
+    },
+    {
+      "term": "Electrooculography",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004585"
     },
     {
       "term": "grip force"
@@ -37,11 +40,6 @@
     },
     {
       "term": "motor control"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
