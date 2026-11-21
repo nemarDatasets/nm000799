@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS, EEG, EMG, EOG, grip force and respiration during a grip force control task in healthy adults (Ortega et al. 2020)",
+  "Name": "hygrip.h5 (fNIRS): Handgrip data with brain and force signals",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "MIT",
