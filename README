@@ -38,7 +38,6 @@ Complete data-set, that comprises the task signal (a dynamically varying force s
 - single HDF5 file hygrip.h5 with one group per participant (A..N, 14 groups); per group oi1 / oi2 (24 x n raw light intensity) and oxy / dxy (24 x n, mol); root attributes oi1_sfreq = oi2_sfreq = 12.5, oi1_units / oi2_units '1', nirs_wl 'wl1[nm]=760,wl2[nm]=850', nirs_SD 'd[cm]=3', scalp_chan_name (24 channel names) (lane 7 tables inspect/figshare_12383639.txt). Paper (Front Neurosci 2020, PMC7649364): "fNIRS was recorded using a NIRScout system (NIRx". The raw oi1/oi2 are converted; oxy/dxy are derived.
 - Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 14 of 14 converted files open with mne.io.read_raw_snirf (MNE-Python).
 - Notes from the readers: channel labels in the source (@scalp_chan_name, channel order): C3 sup-antcor, C3 sup-poscor, C3 suphor-ant, C3 suphor-cor, C3 suphor-pos, C3 hor-antcor, C3 hor-poscor, C3 infhor-ant, C3 infhor-cor, C3 infhor-pos, C3 inf-antcor, C3 inf-poscor, C4 sup-antcor, C4 sup-poscor, C4 suphor-ant, C4 suphor-cor, C4 suphor-pos, C4 hor-antcor, C4 hor-poscor, C4 infhor-ant, C4 infhor-cor, C4 infhor-pos, C4 inf-antcor, C4 inf-poscor; fs 12.5 Hz from @oi1_sfreq; signal arrays without a probe layout: source/detector indices are the channel numbers; stimulus names mapped to one spelling per trigger code (dataset config trial_type_map).
 
 ## Optode positions
@@ -98,3 +97,6 @@ Complete data-set, that comprises the task signal (a dynamically varying force s
 
 - Paper/report check, placement.n_sources: the paper states 10 (doi:10.3389/fnins.2020.00919, page 4, paragraph 23); the deposited data show 24. The data were kept as released (raw data are the reference).
 - Paper/report check, placement.n_detectors: the paper states 8 (doi:10.3389/fnins.2020.00919, page 4, paragraph 23); the deposited data show 24. The data were kept as released (raw data are the reference).
+## SNIRF container notes
+- Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.
+- All 14 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.

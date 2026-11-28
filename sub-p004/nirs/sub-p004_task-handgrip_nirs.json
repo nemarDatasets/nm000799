@@ -9,5 +9,6 @@
   "Manufacturer": "NIRx",
   "ManufacturersModelName": "NIRScout",
   "NIRSPlacementScheme": "montage relative to the 10-20 system, with reference to C3, C4, over bilateral motor cortex (see README)",
-  "CapManufacturersModelName": "custom"
+  "CapManufacturersModelName": "custom",
+  "SNIRFContainerNotes": "Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered."
 }
