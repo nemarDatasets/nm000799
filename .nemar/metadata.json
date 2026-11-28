@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "hygrip.h5 (fNIRS): Handgrip data with brain and force signals",
-  "description": "Multimodal recordings from 14 healthy right-handed adults performing a bimanual grip force control task, where a dynamically varying force target was displayed visually. The dataset combines fNIRS (raw CW amplitude, 760/850 nm) with EEG, EMG, EOG, grip force and respiration signals. It is a BIDS-NIRS conversion of the public HYGRIP release, with EEG and physiology recordings added.",
-  "methods_description": "fNIRS was recorded with a NIRScout system (24 channels, 12.5 Hz, 3 cm source-detector distance, 760 and 850 nm). EEG, EMG and EOG were acquired with a Brain Products actiCHamp amplifier at 4 kHz, then low-pass filtered and downsampled to 1 kHz. Grip force and a breathing belt were also recorded. The original h5 arrays were converted to SNIRF and BrainVision formats.",
+  "description": "This dataset contains multimodal neurobehavioral recordings from 14 healthy right-handed adults performing a bimanual grip force control task. It includes fNIRS (760 and 850 nm, 12.5 Hz), 24-channel EEG, EMG, EOG, grip force and respiration signals, with event markers for task sessions. The data are a BIDS-NIRS conversion of the public HYGRIP release, with EEG and physiology recordings added.",
+  "methods_description": "fNIRS was recorded with a NIRScout system (24 channels, 3 cm source-detector distance, wavelengths 760 and 850 nm, 12.5 Hz). EEG, EMG and EOG were acquired with a Brain Products actiCHamp amplifier at 4 kHz, low-pass filtered and downsampled to 1 kHz. Participants performed a bimanual grip force control task following a visually displayed, dynamically varying force signal.",
   "license": "MIT",
   "dataset_type": "raw",
   "authors": {
@@ -36,7 +36,9 @@
       "term": "grip force control"
     },
     {
-      "term": "multimodal neuroimaging"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -90,7 +92,8 @@
     ".txt",
     ".vhdr",
     ".vmrk",
+    ".yml",
     ".zip"
   ],
-  "source_hash": "4a5fb9c15935fd500fda164b529f35699529d1cda2c3323677909330206da6ce"
+  "source_hash": "96994ed1bdff4195de8e74a65c3f29f22c5b6b045b1212e2ba5336b27f2fb451"
 }
