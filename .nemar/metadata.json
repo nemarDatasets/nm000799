@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "hygrip.h5",
-  "description": "This dataset provides multimodal recordings from 14 healthy right-handed adults performing a bimanual grip force control task. It includes fNIRS (converted to SNIRF), EEG, EMG, EOG, grip force and respiration signals. The BIDS copy is derived from the public figshare release accompanying the HYGRIP characterization paper.",
-  "methods_description": "fNIRS was recorded with a NIRScout system at 12.5 Hz (760 and 850 nm, 3 cm source-detector distance) over 24 channels. EEG, EMG and EOG were recorded with a Brain Products actiCHamp amplifier at 4 kHz, then low-pass filtered and downsampled to 1 kHz. Participants performed a dynamically varying handgrip force-tracking task, and breathing was recorded with a respiration belt.",
+  "description": "Multimodal recordings from 14 healthy right-handed adults performing a bimanual grip force control task. The dataset combines fNIRS, EEG, EMG, EOG, grip force and respiration. It is a BIDS conversion of the public HYGRIP release, with fNIRS stored as SNIRF and EEG, EMG and EOG added as BrainVision files. It supports study of neurobehavioral signals and neurovascular coupling during force control.",
+  "methods_description": "fNIRS was recorded with a NIRScout system at 12.5 Hz (760 and 850 nm, 3 cm source-detector distance) with 24 channels over sensorimotor areas. EEG, EMG and EOG were recorded with a Brain Products actiCHamp amplifier at 4 kHz, then low-pass filtered and downsampled to 1 kHz. Participants performed a handgrip task that tracked a visually displayed, dynamically varying force signal.",
   "license": "MIT",
   "dataset_type": "raw",
   "authors": {
@@ -31,13 +31,13 @@
       "term": "grip force"
     },
     {
-      "term": "respiration"
-    },
-    {
-      "term": "multimodal neuroimaging"
+      "term": "Near-infrared spectroscopy"
     },
     {
       "term": "motor control"
+    },
+    {
+      "term": "respiration"
     }
   ],
   "related_identifiers": [
@@ -94,5 +94,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "28e5e1e90d52a5d0b91f5ca2f9327e5e21eec97b70d755eadc8d4d4843faef02"
+  "source_hash": "c335dd31daa1f0b8f9f1b0f305b247f46f072a39b93da84428bf6f255f2805d8"
 }
