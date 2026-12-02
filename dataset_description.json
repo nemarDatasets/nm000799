@@ -1,5 +1,5 @@
 {
-  "Name": "hygrip.h5",
+  "Name": "HYGRIP: Full-Stack Characterization of Neurobehavioral Signals (fNIRS, EEG, EMG, Force, and Breathing) During a Bimanual Grip Force Control Task",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "MIT",
@@ -37,9 +37,9 @@
   "EthicsApprovals": [
     "The studies involving human participants were reviewed and approved by Imperial College London Research Ethics Committee."
   ],
-  "DatasetVersion": "1.0.16",
+  "DatasetVersion": "1.0.17",
   "Funding": [
     "Engineering and Physical Sciences Research Council"
   ],
-  "Version": "1.0.16"
+  "Version": "1.0.17"
 }

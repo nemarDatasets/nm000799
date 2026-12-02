@@ -1,12 +1,12 @@
 # sourcedata of this NEMAR copy
 
-## figshare_12383639/: the original release, exactly as downloaded
+## figshare_12383639/: the original release, original data archive (auxiliary document/image files removed)
 
 - Source: figshare figshare:12383639, DOI https://doi.org/10.6084/m9.figshare.12383639.v3, URL https://figshare.com/articles/dataset/hygrip_h5/12383639
 - Title (repository metadata): hygrip.h5
 - Retrieved: 2026-11-03T22:00:22Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
 - Licence stated by the source: MIT (https://opensource.org/licenses/MIT); see LICENCE-source.txt.
-- Files: 3 of 3 original files (4,638,329,301 of 4,638,329,301 bytes), same relative paths as released. Archives are kept as released (not unpacked).
+- Files: 2 of 3 original files included (`hygrip-logo.png` is omitted from this NEMAR deposit and remains available from the upstream Figshare record). Archives are kept as released (not unpacked).
 - Checksums: figshare_12383639/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_md5_match": 3}.
 - Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 5 files) are not part of the release and are not included.
 
@@ -19,5 +19,5 @@ Every original file was screened (archives and office files member by member, HD
 
 ## paper/
 
-- 10.3389_fnins.2020.00919.pdf: HYGRIP: Full-Stack Characterization of Neurobehavioral Signals (fNIRS, EEG, EMG, Force, and Breathing) During a Bimanual Grip Force Control Task (https://doi.org/10.3389/fnins.2020.00919), publishedVersion, licence CC-BY; licence statement and source in paper/LICENSE.txt.
+- Paper PDF omitted from this copy (text extract in paper/10.3389_fnins.2020.00919.txt): HYGRIP: Full-Stack Characterization of Neurobehavioral Signals (fNIRS, EEG, EMG, Force, and Breathing) During a Bimanual Grip Force Control Task (https://doi.org/10.3389/fnins.2020.00919), CC-BY; licence statement in paper/LICENSE.txt.
 

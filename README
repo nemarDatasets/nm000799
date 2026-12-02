@@ -1,4 +1,4 @@
-# hygrip.h5
+# HYGRIP: Full-Stack Characterization of Neurobehavioral Signals (fNIRS, EEG, EMG, Force, and Breathing) During a Bimanual Grip Force Control Task
 
 In short: fNIRS, EEG, EMG, EOG, grip force and respiration during a grip force control task in healthy adults (Ortega et al. 2020).
 
@@ -26,9 +26,9 @@ Ortega, Pablo, Zhao, Tong, Faisal, Aldo A. "hygrip.h5". https://figshare.com/art
 - Associated paper: doi:10.3389/fnins.2020.00919 (HYGRIP: Full-Stack Characterization of Neurobehavioral Signals (fNIRS, EEG, EMG, Force, and Breathing) During a Bimanual Grip Force Control Task) [paper link (confirmed, reverse;title)]
 
 
-## Licence and ethics status (2026-12-01)
+## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: MIT. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: MIT (matching the open licence stated by the source record).
 - Ethics approvals recorded in dataset_description.json: The studies involving human participants were reviewed and approved by Imperial College London Research Ethics Committee..
 
 
@@ -93,7 +93,7 @@ Ortega, Pablo, Zhao, Tong, Faisal, Aldo A. "hygrip.h5". https://figshare.com/art
 
 ## Source data, code and quality checks (version 1.0.1)
 
-- sourcedata/figshare_12383639/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- sourcedata/figshare_12383639/: the original release files original data archive (auxiliary document/image files removed) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 1 outlier recordings.
