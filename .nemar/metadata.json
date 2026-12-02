@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "hygrip.h5",
-  "description": "Multimodal recordings from 14 healthy right-handed adults performing a bimanual grip force control task. The dataset combines fNIRS, EEG, EMG, EOG, grip force and respiration. It is a BIDS conversion of the public HYGRIP release, with fNIRS stored as SNIRF and EEG, EMG and EOG added as BrainVision files. It supports study of neurobehavioral signals and neurovascular coupling during force control.",
-  "methods_description": "fNIRS was recorded with a NIRScout system at 12.5 Hz (760 and 850 nm, 3 cm source-detector distance) with 24 channels over sensorimotor areas. EEG, EMG and EOG were recorded with a Brain Products actiCHamp amplifier at 4 kHz, then low-pass filtered and downsampled to 1 kHz. Participants performed a handgrip task that tracked a visually displayed, dynamically varying force signal.",
+  "description": "HYGRIP is a multimodal dataset recorded from 14 healthy, right-handed adults performing a bimanual grip force control task with a visually displayed, dynamically varying force target. It includes functional near-infrared spectroscopy (fNIRS) and EEG, along with EMG, EOG and respiration signals, and the task force signal. This copy is a BIDS-NIRS conversion of the public figshare release, with EEG and physiology recordings added.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRScout system (24 channels, 760 and 850 nm, 12.5 Hz, 3 cm source-detector distance). EEG, EMG and EOG were recorded with a Brain Products actiCHamp amplifier at 4 kHz, then low-pass filtered and downsampled to 1 kHz. The EEG reference was Cz. Surface EMG was recorded over the forearm flexor digitorum superficialis, and a respiration belt recorded breathing.",
   "license": "MIT",
   "dataset_type": "raw",
   "authors": {
@@ -23,21 +23,21 @@
       "term": "EEG"
     },
     {
-      "term": "Electromyography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+      "term": "EMG"
     },
     {
       "term": "grip force"
-    },
-    {
-      "term": "Near-infrared spectroscopy"
     },
     {
       "term": "motor control"
     },
     {
       "term": "respiration"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -82,7 +82,6 @@
     ".h5",
     ".json",
     ".md",
-    ".pdf",
     ".png",
     ".py",
     ".sh",
@@ -94,5 +93,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "c335dd31daa1f0b8f9f1b0f305b247f46f072a39b93da84428bf6f255f2805d8"
+  "source_hash": "908c2dcdbffcb19d543d025ba51f83a117570a78c0374a1678946365692700b0"
 }
