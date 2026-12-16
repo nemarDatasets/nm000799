@@ -13,7 +13,7 @@ Complete data-set, that comprises the task signal (a dynamically varying force s
 
 ## Citation and contact
 
-Ortega, Pablo, Zhao, Tong, Faisal, Aldo A. "hygrip.h5". https://figshare.com/articles/dataset/hygrip_h5/12383639. This deposit is a signal-identical BIDS conversion of that release.
+Ortega, Pablo, Zhao, Tong, Faisal, Aldo A. "hygrip.h5". https://figshare.com/articles/dataset/hygrip_h5/12383639. This deposit is a converted from upstream recordings BIDS conversion of that release.
 
 ## Source
 
@@ -34,7 +34,7 @@ Ortega, Pablo, Zhao, Tong, Faisal, Aldo A. "hygrip.h5". https://figshare.com/art
 
 ## At a glance
 
-- 14 participant(s); 14 SNIRF recording(s); task(s): handgrip; device (sidecar): NIRx NIRScout; sampling 12.5 Hz (conversion is signal-identical; details in Conversion below).
+- 14 participant(s); 14 SNIRF recording(s); task(s): handgrip; device (sidecar): NIRx NIRScout; sampling 12.5 Hz (conversion is converted from upstream recordings; details in Conversion below).
 
 ## Contents of this copy
 

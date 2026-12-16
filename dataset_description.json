@@ -30,7 +30,8 @@
   "SourceDatasets": [
     {
       "DOI": "10.6084/m9.figshare.12383639.v3",
-      "URL": "https://figshare.com/articles/dataset/hygrip_h5/12383639"
+      "URL": "https://figshare.com/articles/dataset/hygrip_h5/12383639",
+      "Version": "1"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3389/fnins.2020.00919).",
