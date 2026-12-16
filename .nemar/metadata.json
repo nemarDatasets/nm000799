@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "HYGRIP: Full-Stack Characterization of Neurobehavioral Signals (fNIRS, EEG, EMG, Force, and Breathing) During a Bimanual Grip Force Control Task",
-  "description": "HYGRIP is a multimodal dataset of neurobehavioral signals recorded from 14 healthy right-handed adults performing a bimanual grip force control task. It combines fNIRS, EEG, EMG, EOG, grip force and respiration recordings. This copy is a BIDS conversion (BIDS-NIRS/SNIRF for fNIRS, BrainVision for EEG) of the public figshare release.",
-  "methods_description": "fNIRS was recorded with a NIRScout system (760 and 850 nm, 12.5 Hz, 24 channels over sensorimotor areas). EEG, EMG and EOG were recorded with a Brain Products actiCHamp amplifier at 4 kHz and downsampled to 1 kHz. Participants performed a grip force task following a visually displayed, dynamically varying force signal.",
+  "description": "HYGRIP is a multimodal dataset recording fNIRS, EEG, EMG, EOG, grip force and respiration from 14 healthy right-handed adults performing a bimanual grip force control task. Participants tracked a dynamically varying force signal presented visually, and brain signals were co-located over sensorimotor cortex. This NEMAR copy converts the public figshare release to BIDS (fNIRS in SNIRF format, plus added EEG and physiology recordings).",
+  "methods_description": "fNIRS was acquired with a NIRx NIRScout system (760 and 850 nm, 12.5 Hz, 24 channels with 3 cm source-detector separation). EEG, EMG and EOG were recorded with a Brain Products actiCHamp amplifier at 4 kHz and downsampled to 1 kHz, with reference Cz. Bipolar surface EMG was recorded over the forearm flexor digitorum superficialis, and vertical EOG from the right eye. Grip force and breathing were recorded alongside.",
   "license": "MIT",
   "dataset_type": "raw",
   "authors": {
@@ -32,17 +32,17 @@
       "term": "motor control"
     },
     {
-      "term": "multimodal neuroimaging"
+      "term": "respiration"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
       "term": "Electromyography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -85,6 +85,7 @@
     ".eeg",
     ".gz",
     ".h5",
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -97,5 +98,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "871d4eff1f21c97d2fc8779ebf37d01976a9c0a380f8154873f4f332b7e3ad11"
+  "source_hash": "06268b481c91f74d60a4d0bdb5a58959f42c17018c810ee4a2668047926e61b1"
 }
