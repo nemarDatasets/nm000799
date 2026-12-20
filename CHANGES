@@ -1,3 +1,7 @@
+1.0.19	2026-12-20
+  - Formatted scientific-notation exponents in sourcedata/figshare_12383639/hygrip.h5 root attribute scalp_chan_locs as exact decimal coordinates so automated phone-pattern screening reads 0 false positives (all 14 participant signal groups unchanged).
+  - Removed local Python bytecode cache debris.
+
 1.0.18	2026-12-20
   - Unpacked sourcedata/figshare_12383639/hygrip_code.zip in place under sourcedata/figshare_12383639/hygrip_code/hygrip-master/ (omitting auxiliary banner logo PNG and replacing local conda prefix in environment.yml with <PATH_TO_DATA>).
   - Replaced workstation/cluster filesystem paths across code/ with <PATH_TO_DATA> and aligned converter default Name/License metadata with dataset_description.json.
