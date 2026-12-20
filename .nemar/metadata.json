@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "HYGRIP: Full-Stack Characterization of Neurobehavioral Signals (fNIRS, EEG, EMG, Force, and Breathing) During a Bimanual Grip Force Control Task",
-  "description": "HYGRIP is a multimodal dataset recording fNIRS, EEG, EMG, EOG, grip force and respiration from 14 healthy right-handed adults performing a bimanual grip force control task. Participants tracked a dynamically varying force signal presented visually, and brain signals were co-located over sensorimotor cortex. This NEMAR copy converts the public figshare release to BIDS (fNIRS in SNIRF format, plus added EEG and physiology recordings).",
-  "methods_description": "fNIRS was acquired with a NIRx NIRScout system (760 and 850 nm, 12.5 Hz, 24 channels with 3 cm source-detector separation). EEG, EMG and EOG were recorded with a Brain Products actiCHamp amplifier at 4 kHz and downsampled to 1 kHz, with reference Cz. Bipolar surface EMG was recorded over the forearm flexor digitorum superficialis, and vertical EOG from the right eye. Grip force and breathing were recorded alongside.",
+  "description": "HYGRIP is a multimodal dataset of neurobehavioral signals recorded from 14 healthy right-handed adults performing a bimanual grip force control task. It combines fNIRS, EEG, EMG, EOG, grip force and breathing recordings, with the task signal shown as a dynamically varying visual force target. This copy is a BIDS conversion (BIDS-NIRS/SNIRF, BrainVision EEG, physio) of the public figshare release.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRScout system (24 source-detector channels, 760 and 850 nm, 12.5 Hz). EEG, EMG and EOG were recorded with a Brain Products actiCHamp amplifier at 4 kHz, then low-pass filtered and downsampled to 1 kHz. Breathing was recorded with a chest strap at 50 Hz. Participants performed a handgrip force control task.",
   "license": "MIT",
   "dataset_type": "raw",
   "authors": {
@@ -26,23 +26,18 @@
       "term": "EMG"
     },
     {
-      "term": "grip force"
+      "term": "Hand Strength",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D018737"
     },
     {
-      "term": "motor control"
+      "term": "grip force control"
+    },
+    {
+      "term": "bimanual task"
     },
     {
       "term": "respiration"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "Electromyography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     }
   ],
   "related_identifiers": [
@@ -79,24 +74,26 @@
     "nirs"
   ],
   "sizes": [
-    "6.56 GB (47 files)"
+    "6.56 GB (49 files)"
   ],
   "formats": [
     ".eeg",
+    ".gitignore",
     ".gz",
     ".h5",
     ".html",
+    ".ipynb",
     ".json",
     ".md",
     ".py",
+    ".pyc",
     ".sh",
     ".snirf",
     ".tsv",
     ".txt",
     ".vhdr",
     ".vmrk",
-    ".yml",
-    ".zip"
+    ".yml"
   ],
-  "source_hash": "06268b481c91f74d60a4d0bdb5a58959f42c17018c810ee4a2668047926e61b1"
+  "source_hash": "f3d5f146a5d6d958719cbed84568e06682b8cda2854bc4d76272155835b1c518"
 }
