@@ -67,19 +67,19 @@
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 
 1.0.5	2026-11-11
-  - Track 2 wave DCE enrichment (Bruno 2026-11-11), additions only: nothing already in the deposit was changed.
+  - Metadata enrichment, additions only: nothing already in the deposit was changed.
   - derivatives/fnirs-montage/: fNIRS montage derivative added (6 text file(s), checked against its MANIFEST.sha256 and the montage QA).
   - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
 
 1.0.4	2026-11-10
-  - Track 2 enrichment (Bruno 2026-11-09), missing values only: nothing already in the deposit was changed.
+  - Metadata enrichment, missing values only: nothing already in the deposit was changed.
   - dataset_description.json: Funding added (1 entry), copied verbatim (funder and award) from the Crossref record of the dataset paper (doi:10.3389/fnins.2020.00919).
 
 1.0.3	2026-11-08
   - Added EEG and physiology: 14 BrainVision recordings (14 subjects, one per fNIRS run; 24 EEG, 4 EMG and 1 EOG channel of the same amplifier, from hygrip.h5) under sub-*/eeg/ with events from the release time stamps, and 14 breathing recordings as *_recording-breathing_physio.tsv.gz under sub-*/nirs/ (StartTime from the shared time stamps); code/modalities/ (converter and reports); README sections 'EEG (added to this copy)' and 'Physiology (added to this copy)'; dataset_description GeneratedBy entry for the conversion.
 
 1.0.2	2026-11-08
-  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit e629b1754d19; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
+  - Paper/report match: code/paper_match/ (match.json: the paper-metadata verification match made against commit e629b1754d19; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
   - sourcedata/paper/ added: 10.3389_fnins.2020.00919.txt (CC-BY).
   - dataset_description.json: EthicsApprovals added (only fields that were missing).
   - *_nirs.json: CapManufacturersModelName, NIRSPlacementScheme added to 14 sidecar files (descriptive fields stated by the paper); no value from the data changed.
