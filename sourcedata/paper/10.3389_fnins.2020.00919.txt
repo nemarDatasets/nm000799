@@ -1,7 +1,7 @@
 # Plain text of the paper: Pablo Ortega (first author) (2020). HYGRIP: Full-Stack Characterization of Neurobehavioral Signals (fNIRS, EEG, EMG, Force, and Breathing) During a Bimanual Grip Force Control Task. Frontiers in Neuroscience. https://doi.org/10.3389/fnins.2020.00919
 # Source of this copy: https://www.frontiersin.org/articles/10.3389/fnins.2020.00919/pdf (publishedVersion), retrieved 2026-11-08T15:27:37Z; source sha256 aa52c508b5fff1a2eaddf1bef8c3cd7494fe72dbd937c1e13c93b1acdd99cdf7.
 # Licence of this copy: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
-# Converted to plain text by the facts lane (pypdf 6.21.4). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
+# Converted to plain text from the open-access article PDF (pypdf 6.21.4). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
 
 --- page 1 ---
 

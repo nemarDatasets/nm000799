@@ -1,7 +1,7 @@
 {
  "cid": "figshare:12383639",
  "code": "census-2026-11-04c",
- "target_dir": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/figshare/12383639",
+ "target_dir": "<PATH_TO_DATA>",
  "time": "2026-11-04T13:53:00Z",
  "recordings": [
   {

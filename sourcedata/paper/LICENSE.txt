@@ -1,7 +1,7 @@
 Paper: HYGRIP: Full-Stack Characterization of Neurobehavioral Signals (fNIRS, EEG, EMG, Force, and Breathing) During a Bimanual Grip Force Control Task
 DOI: https://doi.org/10.3389/fnins.2020.00919
 Journal / year: Frontiers in Neuroscience 2020
-File: 10.3389_fnins.2020.00919.pdf (sha256 aa52c508b5fff1a2eaddf1bef8c3cd7494fe72dbd937c1e13c93b1acdd99cdf7, 1826719 bytes)
+File: 10.3389_fnins.2020.00919.txt (plain-text extract; original PDF omitted)
 Downloaded from: https://www.frontiersin.org/articles/10.3389/fnins.2020.00919/pdf (final URL https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2020.00919/pdf)
 Version: publishedVersion
 Licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.

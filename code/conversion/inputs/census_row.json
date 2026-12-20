@@ -94,7 +94,7 @@
  "size_gb": "4.64",
  "checksums_available": "yes",
  "checksums_src": "repository checksums verified for 3 files at download",
- "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/figshare/12383639",
+ "local_path": "<PATH_TO_DATA>",
  "mirrors": "10.6084/m9.figshare.12383639 (DataCite related)",
  "flags": "none",
  "notes": "sposso rejected loader: load_hygrip_data",

@@ -6,7 +6,7 @@
 - Title (repository metadata): hygrip.h5
 - Retrieved: 2026-11-03T22:00:22Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
 - Licence stated by the source: MIT (https://opensource.org/licenses/MIT); see LICENCE-source.txt.
-- Files: 2 of 3 original files included (`hygrip-logo.png` is omitted from this NEMAR deposit and remains available from the upstream Figshare record). Archives are kept as released (not unpacked).
+- Files: 2 of 3 original upstream items are retained (`hygrip.h5` and the companion archive `hygrip_code.zip`, unpacked in place under `figshare_12383639/hygrip_code/hygrip-master/` with 10 source/notebook/configuration files; auxiliary banner logos `hygrip-logo.png` and `hygrip_logo.png` are omitted and remain available from the upstream Figshare record; the local conda prefix in `environment.yml` was replaced with `<PATH_TO_DATA>`).
 - Checksums: figshare_12383639/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_md5_match": 3}.
 - Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 5 files) are not part of the release and are not included.
 

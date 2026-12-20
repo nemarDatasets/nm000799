@@ -31,16 +31,15 @@
     {
       "DOI": "10.6084/m9.figshare.12383639.v3",
       "URL": "https://figshare.com/articles/dataset/hygrip_h5/12383639",
-      "Version": "1"
+      "Version": "3"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3389/fnins.2020.00919).",
   "EthicsApprovals": [
     "The studies involving human participants were reviewed and approved by Imperial College London Research Ethics Committee."
   ],
-  "DatasetVersion": "1.0.17",
   "Funding": [
     "Engineering and Physical Sciences Research Council"
   ],
-  "Version": "1.0.17"
+  "Version": "1.0.18"
 }
