@@ -52,24 +52,24 @@ def _read_map(txt, where):
 
 
 def subject_map(T, rev, work_id):
-    """source code -> BIDS label from the deposit's own maps: sourcedata/subject_map.tsv at <rev>, the conv/subject_map.tsv
+    """source code -> BIDS label from the deposit's own maps: sourcedata/participant_labels.tsv at <rev>, the conv/participant_labels.tsv
     of the deposit's current tree (the last CORRECTED_L9 line, when a correction re-converted it) and the work dir's
-    conv/subject_map.tsv. They must agree where they overlap; their union is used (a correction may add subjects whose
+    conv/participant_labels.tsv. They must agree where they overlap; their union is used (a correction may add subjects whose
     codes only its own conv map lists)."""
     maps = []
-    txt = git_show(T, rev, 'sourcedata/subject_map.tsv')
+    txt = git_show(T, rev, 'sourcedata/participant_labels.tsv')
     if txt is not None:
-        maps.append(('sourcedata/subject_map.tsv', _read_map(txt, 'sourcedata')))
+        maps.append(('sourcedata/participant_labels.tsv', _read_map(txt, 'sourcedata')))
     corr = f'{R6}<PATH_TO_DATA>'
     if os.path.exists(corr):
         m = re.findall(r'tree=(\S+)', open(corr).read())
         if m:
-            p = os.path.join(os.path.dirname(m[-1].rstrip('/')), 'conv', 'subject_map.tsv')
+            p = os.path.join(os.path.dirname(m[-1].rstrip('/')), 'conv', 'participant_labels.tsv')
             if os.path.exists(p):
                 maps.append((os.path.relpath(p, R6), _read_map(open(p).read(), p)))
     p = f'{R6}<PATH_TO_DATA>'
     if os.path.exists(p):
-        maps.append((f'work/{work_id}/conv/subject_map.tsv', _read_map(open(p).read(), p)))
+        maps.append((f'work/{work_id}/conv/participant_labels.tsv', _read_map(open(p).read(), p)))
     if not maps:
         raise ValueError('no subject map')
     union = {}

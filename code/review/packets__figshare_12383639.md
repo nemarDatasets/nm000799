@@ -160,7 +160,7 @@ NEMAR BIDS deposit of a public fNIRS data release, converted to BIDS-NIRS (BIDS 
 
 ## Original description (repository metadata, shortened)
 
-Complete data-set, that comprises the task signal (a dynamically varying force signal that is displayed visually), co-located brain signals in form of electroencephalography (EEG) and near-infrared spectroscopy (NIRS) that captures a higher spatial resolution oxygenation cortical response, the [...]
+Complete data-set, that comprises the task signal (a dynamically varying force signal that is displayed visually), co-located brain signals in form of electroencephalography (EEG) and near-infrared spectroscopy (NIRS) that captures a higher spatial resolution oxygenation cortical response, the ...
 
 ## Source
 
