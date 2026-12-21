@@ -1,6 +1,6 @@
 # fnirs-montage derivative of nm000799 (tier T7p: placements stated in the paper text)
 
-The recordings of this dataset carry no optode positions. This derivative (geomd0_v13, base commit `0b0c20df5524aeb21bb0543beda13c951b1088ab`, refs/remotes/origin/main of the paper-lane clone) records the placements the dataset's own paper text and README state, with the quoted line, file and line number as evidence. Raw files are not modified.
+The recordings of this dataset carry no optode positions. This derivative (geomd0_v13, base commit `0b0c20df5524aeb21bb0543beda13c951b1088ab`, refs/remotes/origin/main of the metadata verification clone) records the placements the dataset's own paper text and README state, with the quoted line, file and line number as evidence. Raw files are not modified.
 
 ## Tier T7p (heuristic)
 

@@ -108,10 +108,10 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "fnirs_bids converter ",
       "Version": "6c6895473c",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
-      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+      "CodeURL": "https://github.com/nemarDatasets/nm000799/tree/main/code",
+      "Description": "Conversion of the public release to BIDS-NIRS for a NEMAR BIDS deposit"
     }
   ],
   "SourceDatasets": [
@@ -156,7 +156,7 @@ sub-p014
 ```
 # hygrip.h5 (fNIRS)
 
-Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+NEMAR BIDS deposit of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
 ## Original description (repository metadata, shortened)
 

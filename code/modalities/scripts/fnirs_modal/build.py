@@ -10,7 +10,7 @@
       read every added file back (EEG with mne_bids.read_raw_bids, physio/motion by parsing), compare with the source
       numbers recorded at conversion, run the campaign's text scans on the added text files
 
-REV defaults to origin/main of R6/work/<ID>/bids (the caller fetches first). Nothing here pushes or uploads.
+REV defaults to origin/main of R6<PATH_TO_DATA> (the caller fetches first). Nothing here pushes or uploads.
 """
 from __future__ import annotations
 
@@ -60,14 +60,14 @@ def subject_map(T, rev, work_id):
     txt = git_show(T, rev, 'sourcedata/subject_map.tsv')
     if txt is not None:
         maps.append(('sourcedata/subject_map.tsv', _read_map(txt, 'sourcedata')))
-    corr = f'{R6}/work/{work_id}/CORRECTED_L9'
+    corr = f'{R6}<PATH_TO_DATA>'
     if os.path.exists(corr):
         m = re.findall(r'tree=(\S+)', open(corr).read())
         if m:
             p = os.path.join(os.path.dirname(m[-1].rstrip('/')), 'conv', 'subject_map.tsv')
             if os.path.exists(p):
                 maps.append((os.path.relpath(p, R6), _read_map(open(p).read(), p)))
-    p = f'{R6}/work/{work_id}/conv/subject_map.tsv'
+    p = f'{R6}<PATH_TO_DATA>'
     if os.path.exists(p):
         maps.append((f'work/{work_id}/conv/subject_map.tsv', _read_map(open(p).read(), p)))
     if not maps:
@@ -97,7 +97,7 @@ def nirs_runs(base):
 class Ctx:
     def __init__(self, work_id, addon, scratch=None, rev='origin/main'):
         self.work_id = work_id
-        self.W = f'{R6}/work/{work_id}'
+        self.W = f'{R6}<PATH_TO_DATA>'
         self.T = f'{self.W}/bids'
         self.nm = open(f'{self.W}/NEMAR_ID').read().strip()
         self.rev = subprocess.run(['git', '-C', self.T, 'rev-parse', rev], check=True, capture_output=True,
@@ -139,7 +139,7 @@ class Ctx:
 CODE_README = """# code/modalities
 
 Converter used to add the {mods} recordings of the original release to this copy (lane modal1108,
-ieeg-discovery-agent commit {commit10}, scripts/fnirs_modal). <modality>_report.json holds the per-recording numbers:
+fnirs_bids_converter commit {commit10}, scripts/fnirs_modal). <modality>_report.json holds the per-recording numbers:
 sampling rate and samples, channel types, units check (median absolute value and offset-free amplitudes in microvolts),
 mains frequency from the spectrum, events, the shared-trigger check against the fNIRS events of the same run, and the
 data-copy check. scripts/fnirs_modal is the converter; datasets/<source id>.py maps the release files to this copy's own
@@ -198,7 +198,7 @@ def cmd_convert(a):
 def cmd_assemble(a):
     sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     from fnirs_bids.enrich import annex_ext
-    T = f'{R6}/work/{a.work_id}/bids'
+    T = f'{R6}<PATH_TO_DATA>'
     rev = subprocess.run(['git', '-C', T, 'rev-parse', a.rev], check=True, capture_output=True, text=True).stdout.strip()
     st = basetree.materialise(T, rev, a.out)
     bad = basetree.check_keys_reproducible(a.out, st['keys'], annex_ext)
