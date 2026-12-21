@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "HYGRIP: Full-Stack Characterization of Neurobehavioral Signals (fNIRS, EEG, EMG, Force, and Breathing) During a Bimanual Grip Force Control Task",
-  "description": "HYGRIP is a multimodal dataset of simultaneous fNIRS, EEG, EMG, EOG, grip force, and respiration recordings from 14 healthy right-handed adults performing a bimanual grip force control task with visual feedback. The task signal is a dynamically varying force target. The fNIRS data (NIRScout, 760 and 850 nm, 24 channels over sensorimotor cortex) are paired with 1 kHz EEG/EMG/EOG and chest-strap breathing. This copy is a BIDS conversion (SNIRF, BrainVision, physio) of the public figshare release.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRScout system at 12.5 Hz (24 source-detector pairs, 760 and 850 nm, 3 cm separation). EEG, EMG and EOG were recorded with a Brain Products actiCHamp amplifier at 4 kHz, low-pass filtered and downsampled to 1 kHz. Breathing was recorded with a chest strap at 50 Hz. Participants performed a bimanual grip force control task following a visually displayed, dynamically varying force signal.",
+  "description": "HYGRIP is a multimodal dataset of neurobehavioral signals recorded from 14 healthy, right-handed adults performing a bimanual grip force control task. It combines fNIRS, EEG, EMG, EOG, grip force and respiration recordings, with a visually displayed, dynamically varying force target. This copy is a BIDS conversion (fNIRS as SNIRF, EEG/EMG/EOG as BrainVision, breathing as physio) of the public figshare release.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRScout system (24 source-detector channels, 760 and 850 nm, 12.5 Hz). EEG, EMG and EOG were recorded with a Brain Products actiCHamp amplifier at 4 kHz, then low-pass filtered and downsampled to 1 kHz. Respiration was recorded with a chest-strap belt at 50 Hz. Participants performed a handgrip force control task.",
   "license": "MIT",
   "dataset_type": "raw",
   "authors": {
@@ -38,6 +38,11 @@
       "term": "Electroencephalography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -94,5 +99,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "c197374da6efb2469b1f6bff2b94ec8e89d1543b1ffd2c35b8f40a4e88e1831e"
+  "source_hash": "84fc54d7801e559dac97803595675f91386e1c1d9cf7cfb9a597f767ada7461c"
 }
