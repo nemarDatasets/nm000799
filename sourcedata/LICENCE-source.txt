@@ -1,4 +1,0 @@
-Licence of the original release (figshare:12383639) as stated by the source: MIT
-Licence URL: https://opensource.org/licenses/MIT
-Licence statement source: DataCite rightsList
-Redistribution (census reading of the licence): open

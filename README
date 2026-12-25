@@ -1,5 +1,7 @@
 # HYGRIP: Full-Stack Characterization of Neurobehavioral Signals (fNIRS, EEG, EMG, Force, and Breathing) During a Bimanual Grip Force Control Task
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 In short: fNIRS, EEG, EMG, EOG, grip force and respiration during a grip force control task in healthy adults (Ortega et al. 2020).
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.3389%2Ffnins.2020.00919-blue)](https://doi.org/10.3389/fnins.2020.00919)
