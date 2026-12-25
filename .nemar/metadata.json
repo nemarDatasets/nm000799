@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "HYGRIP: Full-Stack Characterization of Neurobehavioral Signals (fNIRS, EEG, EMG, Force, and Breathing) During a Bimanual Grip Force Control Task",
-  "description": "HYGRIP is a multimodal dataset of neurobehavioral signals recorded from 14 healthy right-handed adults during a bimanual grip force control task. It combines fNIRS (NIRScout, 760/850 nm), EEG, EMG and EOG (actiCHamp), grip force and chest-strap breathing recordings. This copy is a BIDS conversion (SNIRF, BrainVision, physio) of the public figshare release.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRScout system at 12.5 Hz with 24 source-detector pairs over bilateral motor cortex at two wavelengths. EEG, EMG and EOG were recorded with a Brain Products actiCHamp amplifier at 4 kHz, then low-pass filtered and downsampled to 1 kHz. Breathing was recorded with a chest strap at 50 Hz while participants performed a handgrip force-tracking task.",
+  "description": "HYGRIP is a multimodal neurobehavioral dataset recorded from 14 healthy right-handed adults performing a bimanual grip force control task. It combines continuous-wave fNIRS (760 and 850 nm), EEG, EMG, EOG and respiration signals. This BIDS copy (BIDS-NIRS/SNIRF plus BrainVision EEG and physio files) converts the public figshare release for reuse.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRScout system at 12.5 Hz over 24 source-detector pairs at 760 and 850 nm. EEG (24 channels), EMG (4 channels) and EOG were recorded with a Brain Products actiCHamp amplifier at 4 kHz, then low-pass filtered and downsampled to 1 kHz. Chest-strap breathing was recorded at 50 Hz during a handgrip force control task.",
   "license": "MIT",
   "dataset_type": "raw",
   "authors": {
@@ -26,6 +26,11 @@
       "term": "EMG"
     },
     {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
       "term": "grip force"
     },
     {
@@ -33,16 +38,6 @@
     },
     {
       "term": "respiration"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -96,5 +91,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "c630eb1363b5741a1f94724abe11142ea6d1df837d6b6a90b308f71ea9ded48d"
+  "source_hash": "c73b4b3ed3da14f0d4e55ab525954d2d8615bb6c91f3cbdacda21a5cbe830487"
 }
