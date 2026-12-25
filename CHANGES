@@ -1,3 +1,10 @@
+1.0.22	2026-12-25
+	- README, participants.json, code/README and code/conversion/run.sh no longer describe sourcedata/ as included; they point to figshare 12383639 version 3.
+	- README states the converted fNIRS signal type correctly: raw light intensity, not haemoglobin concentration.
+	- Removed source participant codes, personal contact details and references to unrelated repositories from code/.
+	- Added LICENSE, the MIT notice of the authors' release.
+	- No recording, channel or event file changed.
+
 1.0.21	2026-12-21
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Removed internal conversion provenance fields from sidecars, cleaned remaining infrastructure tokens in code/.

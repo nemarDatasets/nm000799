@@ -5,7 +5,7 @@
  "skipped": [
   {
    "reason": "the paper states that the EOG of this participant is absent; the array in the release is not an EOG recording",
-   "source": "hygrip.h5:I/eog"
+   "source": "hygrip.h5:<group>/eog"
   },
   {
    "reason": "grip force (PowerLab force transducer, volts) is the behavioural task signal (paper: \"Motor behavior was captured by the force sensor\"), not a requested modality",
@@ -61,7 +61,7 @@
     "sub-p001_task-handgrip_recording-breathing_physio.tsv.gz",
     "sub-p001_task-handgrip_recording-breathing_physio.json"
    ],
-   "source": "hygrip.h5:A/brt",
+   "source": "hygrip.h5:<group>/brt",
    "sampling_frequency": 50.0,
    "n_samples": 70593,
    "channel_types": {
@@ -105,7 +105,7 @@
     "sub-p002_task-handgrip_recording-breathing_physio.tsv.gz",
     "sub-p002_task-handgrip_recording-breathing_physio.json"
    ],
-   "source": "hygrip.h5:B/brt",
+   "source": "hygrip.h5:<group>/brt",
    "sampling_frequency": 50.0,
    "n_samples": 60548,
    "channel_types": {
@@ -149,7 +149,7 @@
     "sub-p003_task-handgrip_recording-breathing_physio.tsv.gz",
     "sub-p003_task-handgrip_recording-breathing_physio.json"
    ],
-   "source": "hygrip.h5:C/brt",
+   "source": "hygrip.h5:<group>/brt",
    "sampling_frequency": 50.0,
    "n_samples": 64278,
    "channel_types": {
@@ -193,7 +193,7 @@
     "sub-p004_task-handgrip_recording-breathing_physio.tsv.gz",
     "sub-p004_task-handgrip_recording-breathing_physio.json"
    ],
-   "source": "hygrip.h5:D/brt",
+   "source": "hygrip.h5:<group>/brt",
    "sampling_frequency": 50.0,
    "n_samples": 64273,
    "channel_types": {
@@ -237,7 +237,7 @@
     "sub-p005_task-handgrip_recording-breathing_physio.tsv.gz",
     "sub-p005_task-handgrip_recording-breathing_physio.json"
    ],
-   "source": "hygrip.h5:E/brt",
+   "source": "hygrip.h5:<group>/brt",
    "sampling_frequency": 50.0,
    "n_samples": 57863,
    "channel_types": {
@@ -281,7 +281,7 @@
     "sub-p006_task-handgrip_recording-breathing_physio.tsv.gz",
     "sub-p006_task-handgrip_recording-breathing_physio.json"
    ],
-   "source": "hygrip.h5:F/brt",
+   "source": "hygrip.h5:<group>/brt",
    "sampling_frequency": 50.0,
    "n_samples": 57268,
    "channel_types": {
@@ -325,7 +325,7 @@
     "sub-p007_task-handgrip_recording-breathing_physio.tsv.gz",
     "sub-p007_task-handgrip_recording-breathing_physio.json"
    ],
-   "source": "hygrip.h5:G/brt",
+   "source": "hygrip.h5:<group>/brt",
    "sampling_frequency": 50.0,
    "n_samples": 79988,
    "channel_types": {
@@ -369,7 +369,7 @@
     "sub-p008_task-handgrip_recording-breathing_physio.tsv.gz",
     "sub-p008_task-handgrip_recording-breathing_physio.json"
    ],
-   "source": "hygrip.h5:H/brt",
+   "source": "hygrip.h5:<group>/brt",
    "sampling_frequency": 50.0,
    "n_samples": 77168,
    "channel_types": {
@@ -413,7 +413,7 @@
     "sub-p009_task-handgrip_recording-breathing_physio.tsv.gz",
     "sub-p009_task-handgrip_recording-breathing_physio.json"
    ],
-   "source": "hygrip.h5:I/brt",
+   "source": "hygrip.h5:<group>/brt",
    "sampling_frequency": 50.0,
    "n_samples": 71078,
    "channel_types": {
@@ -457,7 +457,7 @@
     "sub-p010_task-handgrip_recording-breathing_physio.tsv.gz",
     "sub-p010_task-handgrip_recording-breathing_physio.json"
    ],
-   "source": "hygrip.h5:J/brt",
+   "source": "hygrip.h5:<group>/brt",
    "sampling_frequency": 50.0,
    "n_samples": 76423,
    "channel_types": {
@@ -501,7 +501,7 @@
     "sub-p011_task-handgrip_recording-breathing_physio.tsv.gz",
     "sub-p011_task-handgrip_recording-breathing_physio.json"
    ],
-   "source": "hygrip.h5:K/brt",
+   "source": "hygrip.h5:<group>/brt",
    "sampling_frequency": 50.0,
    "n_samples": 73830,
    "channel_types": {
@@ -545,7 +545,7 @@
     "sub-p012_task-handgrip_recording-breathing_physio.tsv.gz",
     "sub-p012_task-handgrip_recording-breathing_physio.json"
    ],
-   "source": "hygrip.h5:L/brt",
+   "source": "hygrip.h5:<group>/brt",
    "sampling_frequency": 50.0,
    "n_samples": 74093,
    "channel_types": {
@@ -589,7 +589,7 @@
     "sub-p013_task-handgrip_recording-breathing_physio.tsv.gz",
     "sub-p013_task-handgrip_recording-breathing_physio.json"
    ],
-   "source": "hygrip.h5:M/brt",
+   "source": "hygrip.h5:<group>/brt",
    "sampling_frequency": 50.0,
    "n_samples": 76863,
    "channel_types": {
@@ -633,7 +633,7 @@
     "sub-p014_task-handgrip_recording-breathing_physio.tsv.gz",
     "sub-p014_task-handgrip_recording-breathing_physio.json"
    ],
-   "source": "hygrip.h5:N/brt",
+   "source": "hygrip.h5:<group>/brt",
    "sampling_frequency": 50.0,
    "n_samples": 75280,
    "channel_types": {

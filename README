@@ -1,6 +1,6 @@
 # HYGRIP: Full-Stack Characterization of Neurobehavioral Signals (fNIRS, EEG, EMG, Force, and Breathing) During a Bimanual Grip Force Control Task
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+The original source files are not part of this copy. They remain available from the figshare record (see Source).
 
 In short: fNIRS, EEG, EMG, EOG, grip force and respiration during a grip force control task in healthy adults (Ortega et al. 2020).
 
@@ -30,7 +30,7 @@ Ortega, Pablo, Zhao, Tong, Faisal, Aldo A. "hygrip.h5". https://figshare.com/art
 
 ## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: MIT (matching the open MIT licence stated by the source record; upstream copyright notice in `sourcedata/LICENCE-source.txt`).
+- Licence recorded for this deposit: MIT (matching the open MIT licence stated by the source record). `LICENSE` is the MIT notice of the authors' release, copied unchanged from its code archive (hygrip_code.zip).
 - Ethics approvals recorded in dataset_description.json: The studies involving human participants were reviewed and approved by Imperial College London Research Ethics Committee.
 
 
@@ -42,9 +42,9 @@ Ortega, Pablo, Zhao, Tong, Faisal, Aldo A. "hygrip.h5". https://figshare.com/art
 
 - Recordings converted: 42 BIDS recordings across 14 subjects (14 fNIRS SNIRF runs, 5.298 h at 12.5 Hz, 48 channels/run; 14 BrainVision EEG/EMG/EOG runs, 5.313 h at 1000 Hz, 29 channels/run in 13 runs and 28 channels/run in 1 run; and 14 breathing physio runs, 5.442 h at 50 Hz).
 - fNIRS recording files found by the census, by format: {'table': 1}. Only the table files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'py': 4, 'png': 2, 'ipynb': 2, 'gitignore': 1, '': 1, 'yml': 1, 'h5': 1}. They stay available from the source repository.
+- Other files in the release, not converted (file type: count, from the census inventory): {'py': 4, 'png': 2, 'ipynb': 2, 'gitignore': 1, '': 1, 'yml': 1}. They stay available from the source repository.
 - Tasks (BIDS task labels): handgrip.
-- Signal type (census): Hb concentration (table names/headers).
+- Signal type: raw light intensity at 760 and 850 nm (release arrays oi1 and oi2); the derived oxy/dxy concentrations are not converted.
 - BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 672}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
 
 ## Participants
@@ -56,7 +56,7 @@ Ortega, Pablo, Zhao, Tong, Faisal, Aldo A. "hygrip.h5". https://figshare.com/art
 
 - signal tables were written to SNIRF 1.1. Raw light-intensity columns became CW amplitude channels (SNIRF dataType 1, one channel per source-detector pair and wavelength); values are unchanged. The tables carry no probe pair list, so source/detector indices are the channel numbers of the export (S<k>_D<k>), not optode identities; no positions are stored (optodes n/a). Event codes from the marker (or Task) column became stim groups.
 - single HDF5 file hygrip.h5 with one group per participant (A..N, 14 groups); per group oi1 / oi2 (24 x n raw light intensity) and oxy / dxy (24 x n, mol); root attributes oi1_sfreq = oi2_sfreq = 12.5, oi1_units / oi2_units '1', nirs_wl 'wl1[nm]=760,wl2[nm]=850', nirs_SD 'd[cm]=3', scalp_chan_name (24 channel names). Paper (Front Neurosci 2020, PMC7649364): "fNIRS was recorded using a NIRScout system (NIRx". The raw oi1/oi2 are converted; oxy/dxy are derived.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. No source-code to BIDS-label mapping is included.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - Notes from the readers: channel labels in the source (@scalp_chan_name, channel order): C3 sup-antcor, C3 sup-poscor, C3 suphor-ant, C3 suphor-cor, C3 suphor-pos, C3 hor-antcor, C3 hor-poscor, C3 infhor-ant, C3 infhor-cor, C3 infhor-pos, C3 inf-antcor, C3 inf-poscor, C4 sup-antcor, C4 sup-poscor, C4 suphor-ant, C4 suphor-cor, C4 suphor-pos, C4 hor-antcor, C4 hor-poscor, C4 infhor-ant, C4 infhor-cor, C4 infhor-pos, C4 inf-antcor, C4 inf-poscor; fs 12.5 Hz from @oi1_sfreq; signal arrays without a probe layout: source/detector indices are the channel numbers; stimulus names mapped to one spelling per trigger code (dataset config trial_type_map).
 
@@ -78,9 +78,9 @@ Ortega, Pablo, Zhao, Tong, Faisal, Aldo A. "hygrip.h5". https://figshare.com/art
 
 ## EEG (added to this copy)
 
-- 14 EEG recordings of 14 subjects were added under sub-*/eeg/, one per fNIRS run (task handgrip), from the release file hygrip.h5 (group <letter> = the subject's source code, listed in a subject map that has since been removed for privacy). Total duration 5.313 h; sampling rate 1000.0 Hz.
+- 14 EEG recordings of 14 subjects were added under sub-*/eeg/, one per fNIRS run (task handgrip), from the release file hygrip.h5 (one group per participant). Total duration 5.313 h; sampling rate 1000.0 Hz.
 - The eeg, emg and eog arrays of hygrip.h5 come from one amplifier (Brain Products actiCHamp; recorded at 4 kHz, low-pass filtered and downsampled to 1 kHz by the authors, paper Methods) and have the same sample count and the same event time stamps in every group, so each recording holds 24 EEG, 4 EMG and 1 EOG channel. The release holds arrays only (no EDF or BrainVision file), so the data were written as BrainVision (float32, microvolts).
-- Channels: the EEG channels keep the release's position names (scalp_chan_name). EEG channel k sits between the source and detector of fNIRS channel S<k>_D<k> of this copy: the paper places one electrode between each fNIRS source-detector pair, and the release code puts EEG channel k and fNIRS channel k in the same cell of scalp_chan_grid. Reference Cz (paper). The EMG channels are bipolar surface EMG over the flexor digitorum superficialis, left and right forearm, anterior and posterior face (order from the release code: left anterior, left posterior, right anterior, right posterior); the EOG channel is the bipolar vertical EOG of the right eye. The paper states that the EOG of one participant (group I) is absent; that recording has no EOG channel.
+- Channels: the EEG channels keep the release's position names (scalp_chan_name). EEG channel k sits between the source and detector of fNIRS channel S<k>_D<k> of this copy: the paper places one electrode between each fNIRS source-detector pair, and the release code puts EEG channel k and fNIRS channel k in the same cell of scalp_chan_grid. Reference Cz (paper). The EMG channels are bipolar surface EMG over the flexor digitorum superficialis, left and right forearm, anterior and posterior face (order from the release code: left anterior, left posterior, right anterior, right posterior); the EOG channel is the bipolar vertical EOG of the right eye. The paper states that the EOG of one participant is absent; that recording has no EOG channel.
 - Units: the h5 attributes give 'milivolts' for eeg, emg and eog. The EMG and EOG values are millivolts and were converted to volts for writing (sample-to-sample change 0.645-8.39 and 0.856-31.2 microvolts when read as millivolts). The EEG values are volts, not millivolts: read as volts the median sample-to-sample change is 4.23-12.6 microvolts and the median absolute value 2.41-19.8 millivolts (electrode offsets of a DC-coupled amplifier; median absolute deviation from the channel median 15.5-55.9 microvolts, first 60 s); read as millivolts the EEG would change by a few nanovolts per sample, below any amplifier noise. The release code also multiplies the EEG by 1e3 to plot it in millivolts. High-pass filter the EEG before analysis.
 - Events: the time stamps of the h5 eeg events attribute, one events.tsv row each; trial_type session_begin_end, left_hand and right_hand for the release codes -1, 0 and 1 (the names used by the fNIRS events of this copy). The value column is a running code written by the converter (BrainVision markers cannot hold the code -1), not the release code.
 - Sync with the fNIRS runs: the task computer sent a time stamp to the three recording devices at every Go cue, and each h5 array keeps them in its own time base (sample index / sampling rate). EEG events against the fNIRS events.tsv of the same run (one constant offset per run, 0.15 s tolerance; the fNIRS events lie on the 0.08 s sample grid): 13 shared, 1 partial. Not shared: sub-p014 task-handgrip (partial: the offset between the EEG and fNIRS time stamps changes within the run (-2.50 to -2.16 s), so 16 of 29 events match one constant offset). The EEG starts 2.22 to 8.75 s before the fNIRS; offsets, matched events and drift per run are in code/modalities/eeg_report.json.
@@ -93,10 +93,9 @@ Ortega, Pablo, Zhao, Tong, Faisal, Aldo A. "hygrip.h5". https://figshare.com/art
 - Values are the release's numbers, written losslessly; unit volts (h5 attribute brt_units; median absolute value 0.378-1.92 mV).
 - StartTime: the PowerLab ran on its own clock; its h5 events hold the same Go-cue time stamps, and the offset to the first fNIRS sample (one constant offset per run, all events matched within 0.15 s) is the json StartTime: -105.55 to -5.63 s (negative: the breathing recording starts before the fNIRS). Sync per run: 14 shared; numbers in code/modalities/physiology_report.json.
 
-## Source data, code and quality checks (version 1.0.1)
+## Code and quality checks
 
-- sourcedata/figshare_12383639/: the original multimodal HDF5 release file `hygrip.h5` and the companion code archive unpacked in place under `sourcedata/figshare_12383639/hygrip_code/hygrip-master/` (10 files: `.gitignore`, MIT copyright notice, `README.md`, `environment.yml` with local path replaced by `<PATH_TO_DATA>`, `ml_dataset_gen.ipynb`, `presentation.ipynb`, and `utils/` Python modules; auxiliary banner logo PNGs omitted), plus `MANIFEST.tsv` and `EXCLUDED.tsv` (see `sourcedata/README`).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it after downloading the release from figshare, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 1 outlier recordings.
 
@@ -121,11 +120,10 @@ Ortega, Pablo, Zhao, Tong, Faisal, Aldo A. "hygrip.h5". https://figshare.com/art
 
 ## Directory layout
 
-- `dataset_description.json`, `README`, `CHANGES`, `participants.tsv`, `participants.json`, `task-handgrip_events.json`, `.bidsignore`: dataset-level BIDS metadata (`License: "MIT"`), participant table (`sub-p001` to `sub-p014`), and root task event definitions.
+- `dataset_description.json`, `README`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `task-handgrip_events.json`, `.bidsignore`: dataset-level BIDS metadata (`License: "MIT"`), participant table (`sub-p001` to `sub-p014`), and root task event definitions.
 - `sub-p001/` .. `sub-p014/` (14 participants, 42 recordings total):
   - `sub-p*/eeg/`: BrainVision EEG/EMG/EOG recordings (`*_task-handgrip_eeg.vhdr`, `.vmrk`, `.eeg`, `.json`, `*_channels.tsv`, `*_events.tsv`, `*_events.json`; 1000 Hz, 29 channels in 13 participants and 28 channels in 1 participant).
   - `sub-p*/nirs/`: fNIRS SNIRF recordings (`*_task-handgrip_nirs.snirf`, `.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, `*_coordsystem.json`; 12.5 Hz, 48 channels) and chest-strap breathing physiology recordings (`*_task-handgrip_recording-breathing_physio.tsv.gz`, `.json`; 50 Hz).
 - `derivatives/fnirs-montage/`: fNIRS montage tables and paper placement descriptions (`dataset_description.json`, `README.md`, `montages.tsv`, `montage_recordings.tsv`, `paper_placements.tsv`, `paper_placements.json`).
 - `derivatives/neuralreport/`: automated quality-control summary (`dataset_description.json`, `README.md`, `report.html`, `summary.json`).
 - `code/`: BIDS conversion, modality extraction, quality-control, and verification scripts/reports (`code/conversion/`, `code/modalities/`, `code/paper_match/`, `code/pipeline/`, `code/processing/`, `code/qc/`, `code/review/`, `code/track2/`).
-- `sourcedata/`: upstream Figshare release files (`sourcedata/figshare_12383639/hygrip.h5`, unpacked `sourcedata/figshare_12383639/hygrip_code/hygrip-master/`, `MANIFEST.tsv`, `EXCLUDED.tsv`), open-access paper plain-text extract (`sourcedata/paper/10.3389_fnins.2020.00919.txt`, `sourcedata/paper/LICENSE.txt`), `sourcedata/README`, and `sourcedata/LICENCE-source.txt`.

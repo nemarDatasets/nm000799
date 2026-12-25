@@ -5,7 +5,7 @@
  "skipped": [
   {
    "reason": "the paper states that the EOG of this participant is absent; the array in the release is not an EOG recording",
-   "source": "hygrip.h5:I/eog"
+   "source": "hygrip.h5:<group>/eog"
   },
   {
    "reason": "grip force (PowerLab force transducer, volts) is the behavioural task signal (paper: \"Motor behavior was captured by the force sensor\"), not a requested modality",
@@ -100,7 +100,7 @@
     "sub-p001_task-handgrip_events.json",
     "sub-p001_task-handgrip_events.tsv"
    ],
-   "source": "hygrip.h5:A/eeg+emg+eog",
+   "source": "hygrip.h5:<group>/eeg+emg+eog",
    "sampling_frequency": 1000.0,
    "n_samples": 1344600,
    "channel_types": {
@@ -167,7 +167,7 @@
     "sub-p002_task-handgrip_events.json",
     "sub-p002_task-handgrip_events.tsv"
    ],
-   "source": "hygrip.h5:B/eeg+emg+eog",
+   "source": "hygrip.h5:<group>/eeg+emg+eog",
    "sampling_frequency": 1000.0,
    "n_samples": 1176300,
    "channel_types": {
@@ -234,7 +234,7 @@
     "sub-p003_task-handgrip_events.json",
     "sub-p003_task-handgrip_events.tsv"
    ],
-   "source": "hygrip.h5:C/eeg+emg+eog",
+   "source": "hygrip.h5:<group>/eeg+emg+eog",
    "sampling_frequency": 1000.0,
    "n_samples": 1257900,
    "channel_types": {
@@ -301,7 +301,7 @@
     "sub-p004_task-handgrip_events.json",
     "sub-p004_task-handgrip_events.tsv"
    ],
-   "source": "hygrip.h5:D/eeg+emg+eog",
+   "source": "hygrip.h5:<group>/eeg+emg+eog",
    "sampling_frequency": 1000.0,
    "n_samples": 1163700,
    "channel_types": {
@@ -368,7 +368,7 @@
     "sub-p005_task-handgrip_events.json",
     "sub-p005_task-handgrip_events.tsv"
    ],
-   "source": "hygrip.h5:E/eeg+emg+eog",
+   "source": "hygrip.h5:<group>/eeg+emg+eog",
    "sampling_frequency": 1000.0,
    "n_samples": 1139600,
    "channel_types": {
@@ -435,7 +435,7 @@
     "sub-p006_task-handgrip_events.json",
     "sub-p006_task-handgrip_events.tsv"
    ],
-   "source": "hygrip.h5:F/eeg+emg+eog",
+   "source": "hygrip.h5:<group>/eeg+emg+eog",
    "sampling_frequency": 1000.0,
    "n_samples": 1131200,
    "channel_types": {
@@ -502,7 +502,7 @@
     "sub-p007_task-handgrip_events.json",
     "sub-p007_task-handgrip_events.tsv"
    ],
-   "source": "hygrip.h5:G/eeg+emg+eog",
+   "source": "hygrip.h5:<group>/eeg+emg+eog",
    "sampling_frequency": 1000.0,
    "n_samples": 1583800,
    "channel_types": {
@@ -569,7 +569,7 @@
     "sub-p008_task-handgrip_events.json",
     "sub-p008_task-handgrip_events.tsv"
    ],
-   "source": "hygrip.h5:H/eeg+emg+eog",
+   "source": "hygrip.h5:<group>/eeg+emg+eog",
    "sampling_frequency": 1000.0,
    "n_samples": 1526550,
    "channel_types": {
@@ -629,7 +629,7 @@
     "sub-p009_task-handgrip_events.json",
     "sub-p009_task-handgrip_events.tsv"
    ],
-   "source": "hygrip.h5:I/eeg+emg+eog",
+   "source": "hygrip.h5:<group>/eeg+emg+eog",
    "sampling_frequency": 1000.0,
    "n_samples": 1406350,
    "channel_types": {
@@ -695,7 +695,7 @@
     "sub-p010_task-handgrip_events.json",
     "sub-p010_task-handgrip_events.tsv"
    ],
-   "source": "hygrip.h5:J/eeg+emg+eog",
+   "source": "hygrip.h5:<group>/eeg+emg+eog",
    "sampling_frequency": 1000.0,
    "n_samples": 1506900,
    "channel_types": {
@@ -762,7 +762,7 @@
     "sub-p011_task-handgrip_events.json",
     "sub-p011_task-handgrip_events.tsv"
    ],
-   "source": "hygrip.h5:K/eeg+emg+eog",
+   "source": "hygrip.h5:<group>/eeg+emg+eog",
    "sampling_frequency": 1000.0,
    "n_samples": 1461900,
    "channel_types": {
@@ -829,7 +829,7 @@
     "sub-p012_task-handgrip_events.json",
     "sub-p012_task-handgrip_events.tsv"
    ],
-   "source": "hygrip.h5:L/eeg+emg+eog",
+   "source": "hygrip.h5:<group>/eeg+emg+eog",
    "sampling_frequency": 1000.0,
    "n_samples": 1469700,
    "channel_types": {
@@ -896,7 +896,7 @@
     "sub-p013_task-handgrip_events.json",
     "sub-p013_task-handgrip_events.tsv"
    ],
-   "source": "hygrip.h5:M/eeg+emg+eog",
+   "source": "hygrip.h5:<group>/eeg+emg+eog",
    "sampling_frequency": 1000.0,
    "n_samples": 1475500,
    "channel_types": {
@@ -964,7 +964,7 @@
     "sub-p014_task-handgrip_events.json",
     "sub-p014_task-handgrip_events.tsv"
    ],
-   "source": "hygrip.h5:N/eeg+emg+eog",
+   "source": "hygrip.h5:<group>/eeg+emg+eog",
    "sampling_frequency": 1000.0,
    "n_samples": 1482200,
    "channel_types": {
