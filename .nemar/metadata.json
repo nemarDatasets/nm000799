@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "HYGRIP: Full-Stack Characterization of Neurobehavioral Signals (fNIRS, EEG, EMG, Force, and Breathing) During a Bimanual Grip Force Control Task",
-  "description": "HYGRIP is a multimodal dataset of neurobehavioral signals recorded from 14 healthy, right-handed adults performing a bimanual grip force control task. It combines fNIRS, EEG, EMG, EOG, grip force and respiration recordings, with a visually displayed, dynamically varying force target. This copy is a BIDS conversion (fNIRS as SNIRF, EEG/EMG/EOG as BrainVision, breathing as physio) of the public figshare release.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRScout system (24 source-detector channels, 760 and 850 nm, 12.5 Hz). EEG, EMG and EOG were recorded with a Brain Products actiCHamp amplifier at 4 kHz, then low-pass filtered and downsampled to 1 kHz. Respiration was recorded with a chest-strap belt at 50 Hz. Participants performed a handgrip force control task.",
+  "description": "HYGRIP is a multimodal dataset of neurobehavioral signals recorded from 14 healthy right-handed adults during a bimanual grip force control task. It combines fNIRS (NIRScout, 760/850 nm), EEG, EMG and EOG (actiCHamp), grip force and chest-strap breathing recordings. This copy is a BIDS conversion (SNIRF, BrainVision, physio) of the public figshare release.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRScout system at 12.5 Hz with 24 source-detector pairs over bilateral motor cortex at two wavelengths. EEG, EMG and EOG were recorded with a Brain Products actiCHamp amplifier at 4 kHz, then low-pass filtered and downsampled to 1 kHz. Breathing was recorded with a chest strap at 50 Hz while participants performed a handgrip force-tracking task.",
   "license": "MIT",
   "dataset_type": "raw",
   "authors": {
@@ -79,15 +79,12 @@
     "nirs"
   ],
   "sizes": [
-    "10.88 GB (50 files)"
+    "6.56 GB (47 files)"
   ],
   "formats": [
     ".eeg",
-    ".gitignore",
     ".gz",
-    ".h5",
     ".html",
-    ".ipynb",
     ".json",
     ".md",
     ".py",
@@ -99,5 +96,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "84fc54d7801e559dac97803595675f91386e1c1d9cf7cfb9a597f767ada7461c"
+  "source_hash": "c630eb1363b5741a1f94724abe11142ea6d1df837d6b6a90b308f71ea9ded48d"
 }
