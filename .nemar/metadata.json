@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "HYGRIP: Full-Stack Characterization of Neurobehavioral Signals (fNIRS, EEG, EMG, Force, and Breathing) During a Bimanual Grip Force Control Task",
-  "description": "HYGRIP is a multimodal dataset of neurobehavioral signals recorded from 14 healthy right-handed adults performing a bimanual dynamic grip force control task at 25-50% of each hand's maximum voluntary contraction. It combines fNIRS, EEG, EMG, EOG and respiration recordings. This copy is a BIDS 1.10 conversion of the public figshare release, with fNIRS stored as SNIRF, EEG/EMG/EOG as BrainVision and breathing as BIDS physiology.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRScout system (24 channels, 760 and 850 nm, 12.5 Hz). EEG, EMG and EOG were recorded with a Brain Products actiCHamp amplifier and downsampled to 1 kHz. Breathing was recorded with a chest strap and downsampled to 50 Hz. Participants performed a handgrip force task.",
+  "description": "HYGRIP is a multimodal dataset of neurobehavioral signals recorded from 14 healthy right-handed adults performing a dynamic bimanual grip force control task at 25-50% of maximum voluntary contraction. It combines fNIRS, EEG, EMG, EOG and breathing recordings with the task and force signals. This copy is a BIDS 1.10 conversion of the public figshare release, with fNIRS stored as SNIRF, EEG/EMG/EOG as BrainVision and breathing as BIDS physiology.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRScout system (24 channels, 760 and 850 nm, 12.5 Hz). EEG, EMG and EOG were recorded with a Brain Products actiCHamp amplifier and released after low-pass filtering and downsampling from 4 kHz to 1 kHz. Breathing was recorded with a chest strap and downsampled from 1 kHz to 50 Hz. Participants performed a uni-manual dynamic grip force task with visual feedback of the task signal.",
   "license": "MIT",
   "dataset_type": "derivative",
   "authors": {
@@ -39,7 +39,7 @@
       "term": "grip force control"
     },
     {
-      "term": "breathing"
+      "term": "multimodal neuroimaging"
     }
   ],
   "related_identifiers": [
@@ -93,5 +93,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "28f9f4ab484875dba1cfa37d25be6211325d3981cf3b95466a2e92becbf3f15a"
+  "source_hash": "d14b3a59acfc6d9360261e335761162b7569b85b5529c88baee4cdb7ddcc907d"
 }
