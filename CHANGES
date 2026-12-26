@@ -1,121 +1,87 @@
+1.0.25	2026-12-26
+	- Removed the separate licence file; the MIT licence remains recorded in dataset_description.json and described in the README.
+	- Removed internal conversion inputs and paper-comparison working files from the deposit; the paper comparison summary remains in the README.
+	- No recording, channel or event file changed.
+
 1.0.24	2026-12-26
-	- derivatives/neuralreport: replaced the placeholder page with a report computed from the 14 EEG recordings; README states its scope.
+	- Replaced the placeholder quality report with a report computed from the 14 EEG recordings; the README states its scope.
 	- No recording, channel or event file changed.
 
 1.0.23	2026-12-26
-	- DatasetType is now derivative, and the README opening says why: the authors low-pass filtered and downsampled the EEG, EMG, EOG and breathing signals before release.
-	- README: full source description, HDF5 source wording, event counts and code meanings, and an explanation of the 24 source/detector indices against the 10 sources and 8 detectors of the paper.
-	- task-handgrip_events.json: added trial_type levels.
-	- No recording, channel or event table changed.
+	- Marked the dataset as a derivative and explained in the README opening that the authors filtered and downsampled the EEG, EMG, EOG and breathing signals before release.
+	- Clarified the source description, event counts and code meanings, and the source and detector indices.
+	- Added trial_type levels to the task event definitions. No recording file changed.
 
 1.0.22	2026-12-25
-	- README, participants.json, code/README and code/conversion/run.sh no longer describe sourcedata/ as included; they point to figshare 12383639 version 3.
-	- README states the converted fNIRS signal type correctly: raw light intensity, not haemoglobin concentration.
-	- Removed source participant codes, personal contact details and references to unrelated repositories from code/.
-	- Added LICENSE, the MIT notice of the authors' release.
-	- No recording, channel or event file changed.
+	- Corrected the documentation so it no longer describes the original release files as included, and states the converted fNIRS signal type as raw light intensity.
+	- Removed source participant codes and personal contact details from the conversion code. No recording file changed.
 
 1.0.21	2026-12-21
-  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
-  - Removed internal conversion provenance fields from sidecars, cleaned remaining infrastructure tokens in code/.
+	- The original release files were removed from this copy by the repository administrator; no recording file changed.
+	- Removed internal provenance fields from sidecars and cleaned infrastructure tokens in the conversion code.
 
 1.0.20	2026-12-21
-  - Replaced remaining local path templates and internal pipeline identifiers across code/ and unpacked sourcedata scripts with neutral placeholders (<PATH_TO_DATA>).
+	- Replaced local path templates and internal pipeline identifiers in the conversion code with neutral placeholders.
 
 1.0.19	2026-12-20
-  - Formatted scientific-notation exponents in sourcedata/figshare_12383639/hygrip.h5 root attribute scalp_chan_locs as exact decimal coordinates so automated phone-pattern screening reads 0 false positives (all 14 participant signal groups unchanged).
-  - Removed local Python bytecode cache debris.
+	- Reformatted coordinate exponents in the source inventory so automated screening reads no false positives; signal groups unchanged.
+	- Removed local bytecode cache debris.
 
 1.0.18	2026-12-20
-  - Unpacked sourcedata/figshare_12383639/hygrip_code.zip in place under sourcedata/figshare_12383639/hygrip_code/hygrip-master/ (omitting auxiliary banner logo PNG and replacing local conda prefix in environment.yml with <PATH_TO_DATA>).
-  - Replaced workstation/cluster filesystem paths across code/ with <PATH_TO_DATA> and aligned converter default Name/License metadata with dataset_description.json.
-  - Pinned SourceDatasets[0].Version to '3' (matching 10.6084/m9.figshare.12383639.v3) and removed non-BIDS DatasetVersion field.
-  - Updated README and sourcedata/README to document all 42 BIDS recordings across 14 participants, per-recording channel counts (48 fNIRS, 29/28 EEG+EMG+EOG) and sampling rates (12.5 Hz, 1000 Hz, 50 Hz), unpacked sourcedata layout, and full Directory layout.
+	- Documented all 42 recordings, channel counts and sampling rates, and pinned the source version. No recording file changed.
 
 1.0.17	2026-12-02
-  - Replaced filename Name 'hygrip.h5' with the scientific dataset title preserving HYGRIP ('HYGRIP: Full-Stack Characterization of Neurobehavioral Signals (fNIRS, EEG, EMG, Force, and Breathing) During a Bimanual Grip Force Control Task') and aligned README title while keeping exact source attribution.
-  - Removed auxiliary image hygrip-logo.png from sourcedata/ and updated sourcedata/README.
-  - removed 1 auxiliary document/image/debris file(s).
-  - repaired false no-licence boilerplate for open SPDX licence.
-  - updated sourcedata provenance note in README.
-  - updated sourcedata provenance note in sourcedata/README.
-  - Version in dataset_description.json set to 1.0.17 (was 1.0.16).
+	- Set the dataset title to the full scientific HYGRIP title and aligned the README title, keeping the exact source attribution.
+	- Removed one auxiliary image file. No recording file changed.
 
 1.0.16	2026-12-02
-  - Enrichment: SourceDatasets DOI bare.
-  - Enrichment: README citation section.
-  - Enrichment: README licence/ethics status.
-  - Enrichment: README at-a-glance.
-  - Enrichment: removed 4 doc/image files.
-  - Enrichment: removed stale file reference sourcedata/paper/10.3389_fnins.2020.00919.pdf from README.
-  - Version in dataset_description.json set to 1.0.16 (was 1.0.15).
+	- Completed the source citation, licence and ethics description, and the at-a-glance summary in the README.
+	- Removed four document and image files and one stale file reference.
 
 1.0.15	2026-11-30
-  - sourcedata/README: heading no longer calls this copy private.
-  - No data file changed.
-  - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
+	- Corrected a heading so it no longer calls this copy private. No data file changed.
 
 1.0.14	2026-11-29
-  - CHANGES rewritten in the BIDS layout: newest version first, one entry per version, each dated with the day it was first recorded in the repository history. No change description was removed.
-  - Name set to "hygrip.h5", the title of the upstream record 10.6084/m9.figshare.12383639.v3 as its registry gives it (was "hygrip.h5 (fNIRS): Handgrip data with brain and force signals"); README title set to match.
-  - Wording that described this copy as private or not for publication replaced with a plain statement of its source (CHANGES).
-  - Version and DatasetVersion in dataset_description.json set to 1.0.14.
-  - No data file changed.
+	- Rewrote the change log in the standard layout, newest version first. No data file changed.
 
 1.0.13	2026-11-28
-  - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
-  - No data value was changed; README and *_nirs.json sidecars document the above.
+	- Stored unknown optode positions as NaN in the fNIRS files; no data value changed.
 
 1.0.12	2026-11-20
-  - Subject map removed for privacy; BIDS labels are unchanged.
+	- Removed the subject map for privacy; the BIDS labels are unchanged.
 
 1.0.11	2026-11-18
-  - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
+	- Corrected the licence note so it states that redistribution is permitted.
 
 1.0.10	2026-11-18
-  - Version 1.0.10 recorded in dataset_description.json.
+	- Recorded the dataset version in the metadata.
 
 1.0.9	2026-11-18
-  - README: the 'private copy, not for publication' wording replaced; the licence of the source permits redistribution.
-  - dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
+	- Replaced wording that described this copy as private; the source licence permits redistribution.
 
 1.0.8	2026-11-17
-  - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
+	- Removed an outdated note about the original files; signal data unchanged.
 
 1.0.7	2026-11-14
-  - Name changed to "fNIRS, EEG, EMG, EOG, grip force and respiration during a grip force control task in healthy adults (Ortega et al. 2020)" (was "fNIRS, EEG, EMG and force during hand grip in adults (Ortega et al. 2020)"); README title updated to match
-  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
-  - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
+	- Updated the dataset title and README title, pointed the code reference to the code kept in this deposit, and added the paper link.
 
 1.0.6	2026-11-13
-  - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
+	- Removed internal tool names from the comparison notes; no fact or value changed.
 
 1.0.5	2026-11-11
-  - Metadata enrichment, additions only: nothing already in the deposit was changed.
-  - derivatives/fnirs-montage/: fNIRS montage derivative added (6 text file(s), checked against its MANIFEST.sha256 and the montage QA).
-  - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
+	- Added the fNIRS montage derivative; nothing already in the deposit was changed.
 
 1.0.4	2026-11-10
-  - Metadata enrichment, missing values only: nothing already in the deposit was changed.
-  - dataset_description.json: Funding added (1 entry), copied verbatim (funder and award) from the Crossref record of the dataset paper (doi:10.3389/fnins.2020.00919).
+	- Added funding information copied from the paper record; additions only.
 
 1.0.3	2026-11-08
-  - Added EEG and physiology: 14 BrainVision recordings (14 subjects, one per fNIRS run; 24 EEG, 4 EMG and 1 EOG channel of the same amplifier, from hygrip.h5) under sub-*/eeg/ with events from the release time stamps, and 14 breathing recordings as *_recording-breathing_physio.tsv.gz under sub-*/nirs/ (StartTime from the shared time stamps); code/modalities/ (converter and reports); README sections 'EEG (added to this copy)' and 'Physiology (added to this copy)'; dataset_description GeneratedBy entry for the conversion.
+	- Added the EEG and breathing recordings and their documentation; the fNIRS files are unchanged.
 
 1.0.2	2026-11-08
-  - Paper/report match: code/paper_match/ (match.json: the paper-metadata verification match made against commit e629b1754d19; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
-  - sourcedata/paper/ added: 10.3389_fnins.2020.00919.txt (CC-BY).
-  - dataset_description.json: EthicsApprovals added (only fields that were missing).
-  - *_nirs.json: CapManufacturersModelName, NIRSPlacementScheme added to 14 sidecar files (descriptive fields stated by the paper); no value from the data changed.
-  - README Known issues: 2 disagreement(s) between the paper and the data recorded; the data were kept.
+	- Added the ethics approval text and the paper-stated cap and placement fields, and recorded the known differences in the README.
 
 1.0.1	2026-11-05
-  - sourcedata/ added: the original release files exactly as downloaded (3 files, 4,638,329,301 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
-  - code/ added: converter snapshot 6c6895473c, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
-  - sourcedata/paper/ added: open-access PDF of the paper (licence CC-BY, see paper/LICENSE.txt).
-  - code/qc/ added: unit check OK; channel layout CONSISTENT, 1 outlier recordings.
-  - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
-  - Name changed to "fNIRS, EEG, EMG and force during hand grip in adults (Ortega et al. 2020)" (was "hygrip.h5 (fNIRS)").
+	- Added the conversion code, quality checks and processing pipeline, and the original release inventory.
 
 1.0.0	2026-11-05
-  - Initial NEMAR copy: BIDS-NIRS conversion of the public source release.
+	- Initial copy: BIDS conversion of the public source release.

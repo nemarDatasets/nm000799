@@ -31,7 +31,7 @@ Ortega, Pablo, Zhao, Tong, Faisal, Aldo A. "hygrip.h5". https://figshare.com/art
 
 ## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: MIT (matching the open MIT licence stated by the source record). `LICENSE` is the MIT notice of the authors' release, copied unchanged from its code archive (hygrip_code.zip).
+- Licence recorded for this deposit: MIT, matching the MIT licence stated by the source record and recorded in dataset_description.json.
 - Ethics approvals recorded in dataset_description.json: The studies involving human participants were reviewed and approved by Imperial College London Research Ethics Committee.
 
 
@@ -105,10 +105,10 @@ Ortega, Pablo, Zhao, Tong, Faisal, Aldo A. "hygrip.h5". https://figshare.com/art
 
 - Paper: Pablo Ortega (first author) (2020). HYGRIP: Full-Stack Characterization of Neurobehavioral Signals (fNIRS, EEG, EMG, Force, and Breathing) During a Bimanual Grip Force Control Task. Frontiers in Neuroscience. https://doi.org/10.3389/fnins.2020.00919
 - Association with this dataset: confirmed (data statement: raw data (14 subjects) at a doi footnote (figshare hygrip) / deposit ReferencesAndLinks https://doi.org/10.6084/m9.figshare.12383639.v3 (hygrip. ...; N: 14 healthy right-handed volunteers / deposit 14 sub-* folders, 14 recordings; task: unimanual dynamic grip force task (HYGRIP) / deposit TaskName handgrip; device: NIRScout (NIRx), 760/850 nm, 12.5 Hz, 12 channels per hemisphere / deposit NIRScout (NIRx), 12.5 Hz, 760/850; 24 pairs (table export, channel = column); authors: Ortega P, Zhao T, Faisal AA (Frontiers in Neuroscience) / deposit Authors: Ortega, Pablo; Zhao, Tong; Faisal, Aldo A).
-- Checked against this deposit at commit e629b1754d19 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
+- Checked against this deposit during conversion; the comparison values are summarised below.
 - Agrees (6): device.make (NIRx); device.model (NIRScout); device.wavelengths_nm (760, 850); device.sampling_rate_hz (12.5); placement.n_channels (24); participants.n (14).
 - Filled in from the paper (3): CapManufacturersModelName = custom in *_nirs.json (14 files) (doi:10.3389/fnins.2020.00919, page 4, paragraph 23); NIRSPlacementScheme = montage relative to the 10-20 system, with reference to C3, C4, over bilateral motor cortex (see README) in *_nirs.json (14 files) (doi:10.3389/fnins.2020.00919, page 4, paragraph 23; rule: descriptive); EthicsApprovals = The studies involving human participants were reviewed and approved by Imperial College London Research Ethics Committee ... in dataset_description.json (doi:10.3389/fnins.2020.00919, page 8, paragraph 62).
-- Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (2): placement.sd_distance_mm (30); placement.regions (bilateral motor cortex).
+- Stated by the paper, not in the BIDS metadata of this deposit (summarised here, not written into data or participant files) (2): placement.sd_distance_mm (30); placement.regions (bilateral motor cortex).
 - Disagrees (2): placement.n_sources: deposit 24, paper 10; placement.n_detectors: deposit 24, paper 8. See Known issues.
 - Ethics (paper): "The studies involving human participants were reviewed and approved by Imperial College London Research Ethics Committee." (doi:10.3389/fnins.2020.00919, page 8, paragraph 62); consent: "all participants gave their written informed consent".
 
@@ -122,10 +122,10 @@ Ortega, Pablo, Zhao, Tong, Faisal, Aldo A. "hygrip.h5". https://figshare.com/art
 
 ## Directory layout
 
-- `dataset_description.json`, `README`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `task-handgrip_events.json`, `.bidsignore`: dataset-level BIDS metadata (`License: "MIT"`), participant table (`sub-p001` to `sub-p014`), and root task event definitions.
+- `dataset_description.json`, `README`, `CHANGES`, `participants.tsv`, `participants.json`, `task-handgrip_events.json`, `.bidsignore`: dataset-level BIDS metadata (`License: "MIT"`), participant table (`sub-p001` to `sub-p014`), and root task event definitions.
 - `sub-p001/` .. `sub-p014/` (14 participants, 42 recordings total):
   - `sub-p*/eeg/`: BrainVision EEG/EMG/EOG recordings (`*_task-handgrip_eeg.vhdr`, `.vmrk`, `.eeg`, `.json`, `*_channels.tsv`, `*_events.tsv`, `*_events.json`; 1000 Hz, 29 channels in 13 participants and 28 channels in 1 participant).
   - `sub-p*/nirs/`: fNIRS SNIRF recordings (`*_task-handgrip_nirs.snirf`, `.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, `*_coordsystem.json`; 12.5 Hz, 48 channels) and chest-strap breathing physiology recordings (`*_task-handgrip_recording-breathing_physio.tsv.gz`, `.json`; 50 Hz).
 - `derivatives/fnirs-montage/`: fNIRS montage tables and paper placement descriptions (`dataset_description.json`, `README.md`, `montages.tsv`, `montage_recordings.tsv`, `paper_placements.tsv`, `paper_placements.json`).
 - `derivatives/neuralreport/`: automated metadata, timeline and signal-integrity check of the 14 EEG recordings; it does not cover the fNIRS or breathing recordings (`dataset_description.json`, `README.md`, `report.html`, `summary.json`).
-- `code/`: BIDS conversion, modality extraction, quality-control, and verification scripts/reports (`code/conversion/`, `code/modalities/`, `code/paper_match/`, `code/pipeline/`, `code/processing/`, `code/qc/`, `code/review/`, `code/track2/`).
+- `code/`: BIDS conversion, modality extraction, quality-control, and verification scripts/reports (`code/conversion/`, `code/modalities/`, `code/pipeline/`, `code/processing/`, `code/qc/`, `code/review/`, `code/track2/`).
