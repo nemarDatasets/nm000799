@@ -1,3 +1,7 @@
+1.0.24	2026-12-26
+	- derivatives/neuralreport: replaced the placeholder page with a report computed from the 14 EEG recordings; README states its scope.
+	- No recording, channel or event file changed.
+
 1.0.23	2026-12-26
 	- DatasetType is now derivative, and the README opening says why: the authors low-pass filtered and downsampled the EEG, EMG, EOG and breathing signals before release.
 	- README: full source description, HDF5 source wording, event counts and code meanings, and an explanation of the 24 source/detector indices against the 10 sources and 8 detectors of the paper.
