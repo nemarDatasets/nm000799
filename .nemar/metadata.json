@@ -2,10 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "HYGRIP: Full-Stack Characterization of Neurobehavioral Signals (fNIRS, EEG, EMG, Force, and Breathing) During a Bimanual Grip Force Control Task",
-  "description": "HYGRIP is a multimodal neurobehavioral dataset recorded from 14 healthy right-handed adults performing a bimanual grip force control task. It combines continuous-wave fNIRS (760 and 850 nm), EEG, EMG, EOG and respiration signals. This BIDS copy (BIDS-NIRS/SNIRF plus BrainVision EEG and physio files) converts the public figshare release for reuse.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRScout system at 12.5 Hz over 24 source-detector pairs at 760 and 850 nm. EEG (24 channels), EMG (4 channels) and EOG were recorded with a Brain Products actiCHamp amplifier at 4 kHz, then low-pass filtered and downsampled to 1 kHz. Chest-strap breathing was recorded at 50 Hz during a handgrip force control task.",
+  "description": "HYGRIP is a multimodal dataset of neurobehavioral signals recorded from 14 healthy right-handed adults performing a bimanual dynamic grip force control task at 25-50% of each hand's maximum voluntary contraction. It combines fNIRS, EEG, EMG, EOG and respiration recordings. This copy is a BIDS 1.10 conversion of the public figshare release, with fNIRS stored as SNIRF, EEG/EMG/EOG as BrainVision and breathing as BIDS physiology.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRScout system (24 channels, 760 and 850 nm, 12.5 Hz). EEG, EMG and EOG were recorded with a Brain Products actiCHamp amplifier and downsampled to 1 kHz. Breathing was recorded with a chest strap and downsampled to 50 Hz. Participants performed a handgrip force task.",
   "license": "MIT",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Ortega, Pablo": {
       "orcid": "0000-0003-4532-209X"
@@ -31,13 +31,15 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     },
     {
-      "term": "grip force"
+      "term": "Hand Strength",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D018737"
     },
     {
-      "term": "motor control"
+      "term": "grip force control"
     },
     {
-      "term": "respiration"
+      "term": "breathing"
     }
   ],
   "related_identifiers": [
@@ -91,5 +93,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "c73b4b3ed3da14f0d4e55ab525954d2d8615bb6c91f3cbdacda21a5cbe830487"
+  "source_hash": "28f9f4ab484875dba1cfa37d25be6211325d3981cf3b95466a2e92becbf3f15a"
 }
