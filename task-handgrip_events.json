@@ -8,7 +8,12 @@
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)"
+    "Description": "Condition assigned from the numeric event code of the release (hygrip.h5 events attribute)",
+    "Levels": {
+      "left_hand": "Go cue, left hand grip (release code 0)",
+      "right_hand": "Go cue, right hand grip (release code 1)",
+      "session_begin_end": "Session begin/end time stamp (release code -1)"
+    }
   },
   "value": {
     "Description": "Stimulus amplitude / marker value as stored in the source file"

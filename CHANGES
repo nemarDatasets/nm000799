@@ -1,3 +1,9 @@
+1.0.23	2026-12-26
+	- DatasetType is now derivative, and the README opening says why: the authors low-pass filtered and downsampled the EEG, EMG, EOG and breathing signals before release.
+	- README: full source description, HDF5 source wording, event counts and code meanings, and an explanation of the 24 source/detector indices against the 10 sources and 8 detectors of the paper.
+	- task-handgrip_events.json: added trial_type levels.
+	- No recording, channel or event table changed.
+
 1.0.22	2026-12-25
 	- README, participants.json, code/README and code/conversion/run.sh no longer describe sourcedata/ as included; they point to figshare 12383639 version 3.
 	- README states the converted fNIRS signal type correctly: raw light intensity, not haemoglobin concentration.
